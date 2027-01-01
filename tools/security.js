@@ -1,6 +1,6 @@
 // Looks for what must never stand in a public project: secrets, code that runs text, and versions that are not exact.
 import { execFileSync } from 'node:child_process';
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 const root = join(import.meta.dirname, '..');
@@ -21,7 +21,7 @@ const dangers = [
 const files = execFileSync('git', ['ls-files', '--cached', '--others', '--exclude-standard'], { cwd: root, encoding: 'utf8' }).split('\n').filter(Boolean);
 const faults = [];
 for (const file of files) {
-  if (/\.(?:webp|gif|png|woff2)$/.test(file) || file === 'tools/security.js') continue;
+  if (/\.(?:webp|gif|png|woff2)$/.test(file) || file === 'tools/security.js' || !existsSync(join(root, file))) continue;
   const rules = [...secrets, ...(/^(?:src|demo|guide)\//.test(file) ? dangers : [])];
   readFileSync(join(root, file), 'utf8').split('\n').forEach((line, index) => {
     for (const [name, sign] of rules) if (sign.test(line)) faults.push(`${file}:${index + 1} ${name}`);
