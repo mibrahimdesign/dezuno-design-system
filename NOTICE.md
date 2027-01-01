@@ -1,6 +1,6 @@
 # Work of others in this project
 
-The code and the drawings of Dezuno are under the [MIT license](LICENSE). The name Dezuno and its logo are not part of it.
+The code and the drawings of Dezuno are under the [MIT license](LICENSE). The name Dezuno, its logo and its character are not part of it.
 
 | What | Where | License |
 | --- | --- | --- |

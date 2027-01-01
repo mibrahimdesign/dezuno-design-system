@@ -1,40 +1,42 @@
-<div align="center">
-
+<p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.webp">
-  <img src="assets/hero-light.webp" alt="The Dezuno Design System: a code that is checked, a number of a dashboard and a ring, in one look" width="100%">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/guide/hero-en-still.webp">
+  <img src="assets/guide/hero-en.webp" alt="The character of Dezuno waves hello beside the words: the essentials of your interface, in one place" width="100%">
 </picture>
+</p>
+
+<div align="center">
 
 # Dezuno Design System
 
-**The essentials of your interface, in one place.**
+35 components for HTML and React. Light and dark, English and Arabic.
 
-35 components for HTML and React. Light and dark. English and Arabic. One color that changes everything.
-
-[**العربية**](README.ar.md) · [Every component and its options](COMPONENTS.md) · [Security](SECURITY.md) · [Your opinion](https://github.com/mibrahimdesign/dezuno-design-system/issues/new/choose)
+[**العربية**](README.ar.md) · [Every component](COMPONENTS.md) · [Security](SECURITY.md) · [Your opinion](https://github.com/mibrahimdesign/dezuno-design-system/issues/new/choose)
 
 </div>
 
-This is the free version, made for you to try. It is not the full Dezuno. [What the full one adds](#the-full-version) is at the end.
-
-## Contents
-
-1. [Download it](#1-download-it)
-2. [Use it in an HTML page](#2-use-it-in-an-html-page)
-3. [Use it in React](#3-use-it-in-react)
-4. [Turn on the options](#4-turn-on-the-options)
-5. [Make it yours: color, dark, Arabic](#5-make-it-yours)
-6. [A whole form, step by step](#6-a-whole-form)
-7. [The 35 components](#7-the-35-components)
-8. [Good to know](#8-good-to-know)
+Follow me. Five short steps, and your first page stands. This is the free version, made for you to try. [The full one](#the-full-version) has more.
 
 ## 1. Download it
 
-**For an HTML page**
+<p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/guide/download-en-still.webp">
+  <img src="assets/guide/download-en.webp" alt="A finger presses Code, then Download ZIP. A folder comes out and gets the name dezuno" width="100%">
+</picture>
+</p>
 
-1. Press the green **Code** button at the top of this page, then **Download ZIP**.
-2. Open the ZIP. Inside it is a folder called `dist`.
-3. Copy `dist` into your own project and name it `dezuno`.
+Press the green **Code** button at the top of this page, then **Download ZIP**. Inside is a folder called `dist`. Copy it beside your page and name it `dezuno`.
+
+<details><summary><b>I use React</b></summary>
+
+```sh
+npm install github:mibrahimdesign/dezuno-design-system
+```
+
+</details>
+
+<details><summary><b>What is in the folder</b></summary>
 
 ```
 my-page/
@@ -46,15 +48,18 @@ my-page/
    └─ fonts/
 ```
 
-**For React**
+</details>
 
-```sh
-npm install github:mibrahimdesign/dezuno-design-system
-```
+## 2. Write one tag
 
-## 2. Use it in an HTML page
+<p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/guide/first-en-still.webp">
+  <img src="assets/guide/first-en.webp" alt="The tag dz-button is written, and a real button appears below it" width="100%">
+</picture>
+</p>
 
-Put this in `index.html` and open it with a double click. There is nothing to build and nothing to start.
+Put this in `index.html` and open it with a double click. That is all.
 
 ```html
 <!doctype html>
@@ -74,9 +79,9 @@ Put this in `index.html` and open it with a double click. There is nothing to bu
 </html>
 ```
 
-A component is a tag that begins with `dz-`. Write it as you write any other tag, and always close it: `<dz-input></dz-input>`.
+A component is a tag that begins with `dz-`. Always close it: `<dz-input></dz-input>`.
 
-## 3. Use it in React
+<details><summary><b>The same in React</b></summary>
 
 Load the styles once, in the first file of your app:
 
@@ -106,17 +111,18 @@ export function Newsletter() {
 
 The names change a little: `dz-stat-card` is `DzStatCard`, and the event `change` is `onChange`. Everything has types.
 
-## 4. Turn on the options
+</details>
 
-An option is written on the tag. There are three kinds.
+## 3. Turn on what you need
 
-| Kind | In HTML | In React |
-| --- | --- | --- |
-| **on / off** | Write its name to turn it on, leave it out to turn it off: `<dz-button loading>` | `<DzButton loading>` or `loading={busy}` |
-| **choice** | One of a few words: `size="small"` | `size="small"` |
-| **text, number** | `label="Budget"`, `value="60"` | `label="Budget"`, `value={60}` |
+<p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/guide/options-en-still.webp">
+  <img src="assets/guide/options-en.webp" alt="Options are turned on one after the other: variant, size, loading. The button changes, and each word appears in its tag" width="100%">
+</picture>
+</p>
 
-One button, more and more options:
+An option is a word on the tag. Write it to turn it on, take it away to turn it off.
 
 ```html
 <dz-button>Save</dz-button>
@@ -125,14 +131,32 @@ One button, more and more options:
 <dz-button variant="accent" size="small" loading>Save</dz-button>
 ```
 
-**Change an option later**, from your own code. It is a property of the same name:
+**Find every option** in [COMPONENTS.md](COMPONENTS.md), with a picture and code for each component.
+
+<details><summary><b>The three kinds of options</b></summary>
+
+| Kind | In HTML | In React |
+| --- | --- | --- |
+| **on / off** | Write its name to turn it on, leave it out to turn it off: `<dz-button loading>` | `<DzButton loading>` or `loading={busy}` |
+| **choice** | One of a few words: `size="small"` | `size="small"` |
+| **text, number** | `label="Budget"`, `value="60"` | `label="Budget"`, `value={60}` |
+
+</details>
+
+<details><summary><b>Change an option later, from code</b></summary>
+
+It is a property of the same name:
 
 ```js
 const button = document.querySelector('dz-button');
 button.loading = true;
 ```
 
-**Hear what people do.** Every component tells you with an event:
+</details>
+
+<details><summary><b>Hear what people do</b></summary>
+
+Every component tells you with an event:
 
 ```js
 document.querySelector('dz-input').addEventListener('input', (event) => {
@@ -140,7 +164,11 @@ document.querySelector('dz-input').addEventListener('input', (event) => {
 });
 ```
 
-**Put something of your own inside**, such as an icon, with `slot`:
+</details>
+
+<details><summary><b>Put an icon inside</b></summary>
+
+With `slot`:
 
 ```html
 <dz-button variant="secondary">
@@ -149,18 +177,29 @@ document.querySelector('dz-input').addEventListener('input', (event) => {
 </dz-button>
 ```
 
-**See every option.** [COMPONENTS.md](COMPONENTS.md) has all of them, each with its code. On the page of this project you can also turn them on by hand: press the name of a component, change what you like, and copy the code that comes out.
+</details>
+
+<details><summary><b>Try the options by hand</b></summary>
+
+The page of this project has a window for each component: change what you like, and copy the code that comes out. To see it on your own computer, open a terminal in the folder you downloaded, run `npx serve docs`, and open the address it shows.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/options-dark.webp">
   <img src="assets/options-light.webp" alt="The window of dz-stat-card: the component, its code, and a control for every option" width="100%">
 </picture>
 
-To see that page on your own computer, open a terminal in the folder you downloaded, run `npx serve docs`, and open the address it shows.
+</details>
 
-## 5. Make it yours
+## 4. Change one color
 
-**One color.** Write it once, in your own CSS after `theme.css`. Fills, words, soft grounds and focus rings are worked out from it, in light and in dark, and stay readable.
+<p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/guide/color-en-still.webp">
+  <img src="assets/guide/color-en.webp" alt="The value of --dz-brand changes, and the button, the ring, the slider and the character change with it" width="100%">
+</picture>
+</p>
+
+Write it once, in your own CSS after `theme.css`. Everything follows, in light and in dark, and stays readable.
 
 ```css
 :root {
@@ -168,24 +207,18 @@ To see that page on your own computer, open a terminal in the folder you downloa
 }
 ```
 
+<details><summary><b>See four colors</b></summary>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/colors-dark.webp">
   <img src="assets/colors-light.webp" alt="The same components in blue, green, orange and violet" width="100%">
 </picture>
 
-**Light and dark.** By itself, the page follows the device. To choose:
+</details>
 
-```html
-<html lang="en" data-theme="dark">
-```
+<details><summary><b>Change more than the color</b></summary>
 
-**Arabic.** Set the language and the direction. The components turn around, and speak Arabic to screen readers.
-
-```html
-<html lang="ar" dir="rtl">
-```
-
-**Anything else.** Every color, corner and time is a CSS variable in [`theme.css`](src/theme.css). Use them in your own styles too: `var(--dz-color-bg-subtle)`. One part of one component can be changed from outside:
+Every color, corner and time is a CSS variable in [`theme.css`](src/theme.css). Use them in your own styles too: `var(--dz-color-bg-subtle)`. One part of one component can be changed from outside:
 
 ```css
 dz-card::part(card) {
@@ -193,7 +226,41 @@ dz-card::part(card) {
 }
 ```
 
-## 6. A whole form
+</details>
+
+## 5. Arabic and dark
+
+<p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/guide/turn-en-still.webp">
+  <img src="assets/guide/turn-en.webp" alt="A card turns from English to Arabic, then from light to dark. Each time one line of code changes" width="100%">
+</picture>
+</p>
+
+The components turn around for Arabic, and speak it to screen readers:
+
+```html
+<html lang="ar" dir="rtl">
+```
+
+Dark follows the device by itself. To choose it:
+
+```html
+<html lang="en" data-theme="dark">
+```
+
+## The 35 components
+
+| | |
+| --- | --- |
+| **Actions and ways** | [button](COMPONENTS.md#button) · [segmented](COMPONENTS.md#segmented) · [menu](COMPONENTS.md#menu) · [tabs](COMPONENTS.md#tabs) · [accordion](COMPONENTS.md#accordion) · [steps](COMPONENTS.md#steps) · [pagination](COMPONENTS.md#pagination) · [breadcrumb](COMPONENTS.md#breadcrumb) |
+| **Forms** | [input](COMPONENTS.md#input) · [otp](COMPONENTS.md#otp) · [select](COMPONENTS.md#select) · [radio](COMPONENTS.md#radio) · [checkbox](COMPONENTS.md#checkbox) · [switch](COMPONENTS.md#switch) · [slider](COMPONENTS.md#slider) · [stepper](COMPONENTS.md#stepper) · [rating](COMPONENTS.md#rating) · [textarea](COMPONENTS.md#textarea) · [file-drop](COMPONENTS.md#file-drop) |
+| **Showing things** | [stat-card](COMPONENTS.md#stat-card) · [card](COMPONENTS.md#card) · [timeline](COMPONENTS.md#timeline) · [empty-state](COMPONENTS.md#empty-state) · [ring](COMPONENTS.md#ring) · [number](COMPONENTS.md#number) · [avatar](COMPONENTS.md#avatar) · [badge](COMPONENTS.md#badge) · [tag](COMPONENTS.md#tag) · [skeleton](COMPONENTS.md#skeleton) |
+| **Answers** | [message](COMPONENTS.md#message) · [toast](COMPONENTS.md#toast) · [dialog](COMPONENTS.md#dialog) · [progress](COMPONENTS.md#progress) · [tooltip](COMPONENTS.md#tooltip) · [spinner](COMPONENTS.md#spinner) |
+
+## Good to know
+
+<details><summary><b>A whole form, ready to copy</b></summary>
 
 The components are real form fields. They go with the form, wait for what is required, and say what is missing.
 
@@ -218,18 +285,9 @@ The components are real form fields. They go with the form, wait for what is req
 </script>
 ```
 
-## 7. The 35 components
+</details>
 
-![People use the page: menus, a code, a slider, another color, light and Arabic](assets/demo.gif)
-
-| | |
-| --- | --- |
-| **Actions and ways** | [button](COMPONENTS.md#button) · [segmented](COMPONENTS.md#segmented) · [menu](COMPONENTS.md#menu) · [tabs](COMPONENTS.md#tabs) · [accordion](COMPONENTS.md#accordion) · [steps](COMPONENTS.md#steps) · [pagination](COMPONENTS.md#pagination) · [breadcrumb](COMPONENTS.md#breadcrumb) |
-| **Forms** | [input](COMPONENTS.md#input) · [otp](COMPONENTS.md#otp) · [select](COMPONENTS.md#select) · [radio](COMPONENTS.md#radio) · [checkbox](COMPONENTS.md#checkbox) · [switch](COMPONENTS.md#switch) · [slider](COMPONENTS.md#slider) · [stepper](COMPONENTS.md#stepper) · [rating](COMPONENTS.md#rating) · [textarea](COMPONENTS.md#textarea) · [file-drop](COMPONENTS.md#file-drop) |
-| **Showing things** | [stat-card](COMPONENTS.md#stat-card) · [card](COMPONENTS.md#card) · [timeline](COMPONENTS.md#timeline) · [empty-state](COMPONENTS.md#empty-state) · [ring](COMPONENTS.md#ring) · [number](COMPONENTS.md#number) · [avatar](COMPONENTS.md#avatar) · [badge](COMPONENTS.md#badge) · [tag](COMPONENTS.md#tag) · [skeleton](COMPONENTS.md#skeleton) |
-| **Answers** | [message](COMPONENTS.md#message) · [toast](COMPONENTS.md#toast) · [dialog](COMPONENTS.md#dialog) · [progress](COMPONENTS.md#progress) · [tooltip](COMPONENTS.md#tooltip) · [spinner](COMPONENTS.md#spinner) |
-
-## 8. Good to know
+<details><summary><b>Browsers, keyboard and safety</b></summary>
 
 - **Browsers:** Chrome and Edge 123, Firefox 129, Safari 18, and newer.
 - **Keyboard and screen readers:** every component works with the keyboard alone, and has a name and a state for screen readers. A field without a visible label takes its name from `aria-label`.
@@ -237,7 +295,9 @@ The components are real form fields. They go with the form, wait for what is req
 - **Safe:** nothing is sent, stored or tracked, and everything works under a strict security policy. See [SECURITY.md](SECURITY.md).
 - **React on a server:** this version runs in the browser. In an app that also draws on the server, load the components only in the browser.
 
-<details><summary>If something does not show</summary>
+</details>
+
+<details><summary><b>If something does not show</b></summary>
 
 - **The tags show only as plain text:** `dezuno.js` was not found. Check that the folder beside your page is called `dezuno`.
 - **There are no colors:** `theme.css` is missing, or stands after your own CSS.
@@ -246,7 +306,7 @@ The components are real form fields. They go with the form, wait for what is req
 
 </details>
 
-<details><summary>Change the components themselves</summary>
+<details><summary><b>Change the components themselves</b></summary>
 
 ```sh
 git clone https://github.com/mibrahimdesign/dezuno-design-system.git
@@ -260,6 +320,13 @@ npm run dev
 </details>
 
 ## The full version
+
+<p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/guide/end-en-still.webp">
+  <img src="assets/guide/end-en.webp" alt="The character winks and waves beside the words: now it is your turn" width="100%">
+</picture>
+</p>
 
 The full Dezuno has the same names and the same color setup, so what you build here moves up with you. It adds tables, charts, calendars, chat, ready pages, Next.js, Angular and a Figma file. It is available on request.
 

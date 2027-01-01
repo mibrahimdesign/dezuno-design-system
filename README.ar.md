@@ -1,44 +1,50 @@
-<div align="center">
-
+<p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-ar-dark.webp">
-  <img src="assets/hero-ar-light.webp" alt="Dezuno Design System: رمز يجري التحقق منه، ورقم من لوحة متابعة، وحلقة، بشكل واحد" width="100%">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/guide/hero-ar-still.webp">
+  <img src="assets/guide/hero-ar.webp" alt="شخصية Dezuno تلوّح بيدها بجانب عبارة: كل أساسيات واجهتك في مكان واحد" width="100%">
 </picture>
+</p>
+
+<div align="center">
 
 # Dezuno Design System
 
-**كل أساسيات واجهتك في مكان واحد.**
+35 مكوّنًا لـ HTML و React. فاتح وداكن، وعربي وإنجليزي.
 
-35 مكوّنًا لـ HTML و React. فاتح وداكن. عربي وإنجليزي. ولون واحد يغيّر كل شيء.
-
-[**English**](README.md) · [كل المكوّنات وخياراتها](COMPONENTS.ar.md) · [الأمان](SECURITY.md) · [رأيك](https://github.com/mibrahimdesign/dezuno-design-system/issues/new/choose)
+[كل المكوّنات](COMPONENTS.ar.md) · [الأمان](SECURITY.md) · [رأيك](https://github.com/mibrahimdesign/dezuno-design-system/issues/new/choose) · [**English**](README.md)
 
 </div>
 
 <div dir="rtl">
 
-هذه هي النسخة المجانية، وقد صُنعت لتجرّبها. وهي ليست Dezuno الكامل، وستجد [ما تضيفه النسخة الكاملة](#النسخة-الكاملة) في آخر الصفحة.
+اتبعني في خمس خطوات قصيرة، وستكون صفحتك الأولى جاهزة. هذه هي النسخة المجانية وقد صُنعت لتجرّبها، وفي [النسخة الكاملة](#النسخة-الكاملة) المزيد.
 
-## المحتويات
-
-1. [التحميل](#1-التحميل)
-2. [الاستخدام في صفحة HTML](#2-الاستخدام-في-صفحة-html)
-3. [الاستخدام في React](#3-الاستخدام-في-react)
-4. [تشغيل الخيارات](#4-تشغيل-الخيارات)
-5. [اجعله يشبهك: اللون والوضع الداكن والعربية](#5-اجعله-يشبهك)
-6. [نموذج كامل](#6-نموذج-كامل)
-7. [المكوّنات الخمسة والثلاثون](#7-المكوّنات-الخمسة-والثلاثون)
-8. [معلومات مفيدة](#8-معلومات-مفيدة)
-
-## 1. التحميل
-
-**لصفحة HTML**
-
-1. اضغط الزر الأخضر **Code** أعلى هذه الصفحة، ثم **Download ZIP**.
-2. افتح الملف المضغوط، وستجد داخله مجلدًا اسمه <code dir="ltr">dist</code>.
-3. انسخ <code dir="ltr">dist</code> إلى مشروعك وغيّر اسمه إلى <code dir="ltr">dezuno</code>.
+## 1. حمّله
 
 </div>
+
+<p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/guide/download-ar-still.webp">
+  <img src="assets/guide/download-ar.webp" alt="إصبع يضغط Code ثم Download ZIP، فيخرج مجلد ويصبح اسمه dezuno" width="100%">
+</picture>
+</p>
+
+<div dir="rtl">
+
+اضغط الزر الأخضر **Code** أعلى هذه الصفحة، ثم **Download ZIP**. ستجد داخل الملف مجلدًا اسمه <code dir="ltr">dist</code>. انسخه بجانب صفحتك وغيّر اسمه إلى <code dir="ltr">dezuno</code>.
+
+</div>
+
+<details><summary dir="rtl"><b>أستخدم React</b></summary>
+
+```sh
+npm install github:mibrahimdesign/dezuno-design-system
+```
+
+</details>
+
+<details><summary dir="rtl"><b>ما الذي في المجلد؟</b></summary>
 
 ```
 my-page/
@@ -54,19 +60,26 @@ my-page/
 
 يحتوي <code dir="ltr">dezuno.js</code> على المكوّنات، و <code dir="ltr">theme.css</code> على الألوان والمقاسات والوضعين الفاتح والداكن، و <code dir="ltr">fonts.css</code> على الخط للعربية والإنجليزية.
 
-**لـ React**
-
 </div>
 
-```sh
-npm install github:mibrahimdesign/dezuno-design-system
-```
+</details>
 
 <div dir="rtl">
 
-## 2. الاستخدام في صفحة HTML
+## 2. اكتب وسمًا واحدًا
 
-ضع هذا الكود في <code dir="ltr">index.html</code> وافتح الملف بضغطتين. لا يوجد ما تبنيه أو تشغّله.
+</div>
+
+<p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/guide/first-ar-still.webp">
+  <img src="assets/guide/first-ar.webp" alt="يُكتب الوسم dz-button فيظهر زر حقيقي أسفله" width="100%">
+</picture>
+</p>
+
+<div dir="rtl">
+
+ضع هذا الكود في <code dir="ltr">index.html</code> وافتح الملف بضغطتين. هذا كل شيء.
 
 </div>
 
@@ -90,9 +103,13 @@ npm install github:mibrahimdesign/dezuno-design-system
 
 <div dir="rtl">
 
-المكوّن وسم يبدأ بـ <code dir="ltr">dz-</code>. اكتبه كما تكتب أي وسم آخر، وأغلقه دائمًا: <code dir="ltr">&lt;dz-input&gt;&lt;/dz-input&gt;</code>.
+كل مكوّن وسم يبدأ بـ <code dir="ltr">dz-</code>. أغلقه دائمًا: <code dir="ltr">&lt;dz-input&gt;&lt;/dz-input&gt;</code>.
 
-## 3. الاستخدام في React
+</div>
+
+<details><summary dir="rtl"><b>الشيء نفسه في React</b></summary>
+
+<div dir="rtl">
 
 أضف ملفات الشكل مرة واحدة في أول ملف من تطبيقك:
 
@@ -130,17 +147,26 @@ export function Newsletter() {
 
 تتغير الأسماء قليلًا: <code dir="ltr">dz-stat-card</code> يصبح <code dir="ltr">DzStatCard</code>، والحدث <code dir="ltr">change</code> يصبح <code dir="ltr">onChange</code>. ولكل شيء أنواع TypeScript جاهزة.
 
-## 4. تشغيل الخيارات
+</div>
 
-يُكتب الخيار داخل الوسم، وهو واحد من ثلاثة أنواع:
+</details>
 
-| النوع | في HTML | في React |
-| --- | --- | --- |
-| **تشغيل / إيقاف** | اكتب اسمه لتشغيله واحذفه لإيقافه: <code dir="ltr">&lt;dz-button loading&gt;</code> | <code dir="ltr">&lt;DzButton loading&gt;</code> أو <code dir="ltr">loading={busy}</code> |
-| **اختيار** | كلمة من عدة كلمات: <code dir="ltr">size="small"</code> | <code dir="ltr">size="small"</code> |
-| **نص أو رقم** | <code dir="ltr">label="الميزانية"</code> و <code dir="ltr">value="60"</code> | <code dir="ltr">label="الميزانية"</code> و <code dir="ltr">value={60}</code> |
+<div dir="rtl">
 
-زر واحد، ونضيف إليه خيارًا بعد خيار:
+## 3. شغّل ما تحتاجه
+
+</div>
+
+<p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/guide/options-ar-still.webp">
+  <img src="assets/guide/options-ar.webp" alt="تُشغَّل الخيارات واحدًا بعد الآخر: variant ثم size ثم loading، فيتغير الزر وتظهر كل كلمة في الوسم" width="100%">
+</picture>
+</p>
+
+<div dir="rtl">
+
+الخيار كلمة داخل الوسم. اكتبها لتشغيله، واحذفها لإيقافه.
 
 </div>
 
@@ -153,7 +179,29 @@ export function Newsletter() {
 
 <div dir="rtl">
 
-**لتغيير خيار لاحقًا** من الكود، استخدم الاسم نفسه:
+**كل الخيارات** في [صفحة المكوّنات](COMPONENTS.ar.md)، مع صورة وكود لكل مكوّن.
+
+</div>
+
+<details><summary dir="rtl"><b>أنواع الخيارات الثلاثة</b></summary>
+
+<div dir="rtl">
+
+| النوع | في HTML | في React |
+| --- | --- | --- |
+| **تشغيل / إيقاف** | اكتب اسمه لتشغيله واحذفه لإيقافه: <code dir="ltr">&lt;dz-button loading&gt;</code> | <code dir="ltr">&lt;DzButton loading&gt;</code> أو <code dir="ltr">loading={busy}</code> |
+| **اختيار** | كلمة من عدة كلمات: <code dir="ltr">size="small"</code> | <code dir="ltr">size="small"</code> |
+| **نص أو رقم** | <code dir="ltr">label="الميزانية"</code> و <code dir="ltr">value="60"</code> | <code dir="ltr">label="الميزانية"</code> و <code dir="ltr">value={60}</code> |
+
+</div>
+
+</details>
+
+<details><summary dir="rtl"><b>تغيير خيار لاحقًا من الكود</b></summary>
+
+<div dir="rtl">
+
+استخدم الاسم نفسه:
 
 </div>
 
@@ -162,9 +210,13 @@ const button = document.querySelector('dz-button');
 button.loading = true;
 ```
 
+</details>
+
+<details><summary dir="rtl"><b>معرفة ما فعله المستخدم</b></summary>
+
 <div dir="rtl">
 
-**لمعرفة ما فعله المستخدم**، استمع إلى الحدث:
+كل مكوّن يخبرك بحدث:
 
 </div>
 
@@ -174,9 +226,13 @@ document.querySelector('dz-input').addEventListener('input', (event) => {
 });
 ```
 
+</details>
+
+<details><summary dir="rtl"><b>وضع أيقونة داخل المكوّن</b></summary>
+
 <div dir="rtl">
 
-**لوضع شيء من عندك داخل المكوّن**، مثل أيقونة، استخدم <code dir="ltr">slot</code>:
+استخدم <code dir="ltr">slot</code>:
 
 </div>
 
@@ -187,9 +243,13 @@ document.querySelector('dz-input').addEventListener('input', (event) => {
 </dz-button>
 ```
 
+</details>
+
+<details><summary dir="rtl"><b>تجربة الخيارات بنفسك</b></summary>
+
 <div dir="rtl">
 
-**لرؤية كل الخيارات**، تجدها جميعًا في [COMPONENTS.ar.md](COMPONENTS.ar.md) مع الكود. ويمكنك أيضًا في صفحة المشروع تشغيلها بنفسك: اضغط على اسم أي مكوّن، وغيّر ما تريد، ثم انسخ الكود الناتج.
+في صفحة المشروع نافذة لكل مكوّن: غيّر ما تريد، ثم انسخ الكود الناتج. لفتحها على جهازك، افتح Terminal في المجلد الذي حمّلته، واكتب <code dir="ltr">npx serve docs</code>، ثم افتح العنوان الذي يظهر.
 
 </div>
 
@@ -198,13 +258,24 @@ document.querySelector('dz-input').addEventListener('input', (event) => {
   <img src="assets/options-ar-light.webp" alt="نافذة dz-stat-card: المكوّن والكود وأداة تحكم لكل خيار" width="100%">
 </picture>
 
+</details>
+
 <div dir="rtl">
 
-لفتح تلك الصفحة على جهازك، افتح Terminal في المجلد الذي حمّلته، واكتب <code dir="ltr">npx serve docs</code>، ثم افتح العنوان الذي يظهر.
+## 4. غيّر لونًا واحدًا
 
-## 5. اجعله يشبهك
+</div>
 
-**لون واحد.** اكتبه مرة واحدة في ملف CSS الخاص بك بعد <code dir="ltr">theme.css</code>. تُحسب منه التعبئة والنصوص والخلفيات الهادئة وحلقات التركيز، في الفاتح والداكن، وتبقى مقروءة.
+<p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/guide/color-ar-still.webp">
+  <img src="assets/guide/color-ar.webp" alt="تتغير قيمة --dz-brand فيتغير معها الزر والحلقة وشريط القيمة والشخصية" width="100%">
+</picture>
+</p>
+
+<div dir="rtl">
+
+اكتبه مرة واحدة في ملف CSS الخاص بك بعد <code dir="ltr">theme.css</code>. كل شيء يتبعه، في الفاتح والداكن، ويبقى مقروءًا.
 
 </div>
 
@@ -214,26 +285,20 @@ document.querySelector('dz-input').addEventListener('input', (event) => {
 }
 ```
 
+<details><summary dir="rtl"><b>شاهد أربعة ألوان</b></summary>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/colors-dark.webp">
   <img src="assets/colors-light.webp" alt="المكوّنات نفسها بالأزرق والأخضر والبرتقالي والبنفسجي" width="100%">
 </picture>
 
-<div dir="rtl">
+</details>
 
-**الفاتح والداكن.** تتبع الصفحة إعداد الجهاز من نفسها. ولتختار أنت:
-
-</div>
-
-```html
-<html lang="ar" dir="rtl" data-theme="dark">
-```
+<details><summary dir="rtl"><b>تغيير أكثر من اللون</b></summary>
 
 <div dir="rtl">
 
-**العربية.** اكتب <code dir="ltr">lang="ar"</code> و <code dir="ltr">dir="rtl"</code> كما في السطر السابق، فينقلب اتجاه المكوّنات وتتحدث العربية مع قارئات الشاشة.
-
-**كل ما عدا ذلك.** كل لون وزاوية ومدة حركة متغيّر CSS في [<code dir="ltr">theme.css</code>](src/theme.css)، ويمكنك استخدامه في تصميمك أيضًا: <code dir="ltr">var(--dz-color-bg-subtle)</code>. ويمكن تغيير جزء واحد من مكوّن واحد من الخارج:
+كل لون وزاوية ومدة حركة متغيّر CSS في [<code dir="ltr">theme.css</code>](src/theme.css)، ويمكنك استخدامه في تصميمك أيضًا: <code dir="ltr">var(--dz-color-bg-subtle)</code>. ويمكن تغيير جزء واحد من مكوّن واحد من الخارج:
 
 </div>
 
@@ -243,9 +308,69 @@ dz-card::part(card) {
 }
 ```
 
+</details>
+
 <div dir="rtl">
 
-## 6. نموذج كامل
+## 5. إنجليزي أو داكن
+
+</div>
+
+<p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/guide/turn-ar-still.webp">
+  <img src="assets/guide/turn-ar.webp" alt="بطاقة تنقلب من العربية إلى الإنجليزية ثم من الفاتح إلى الداكن، وفي كل مرة يتغير سطر واحد" width="100%">
+</picture>
+</p>
+
+<div dir="rtl">
+
+تتبع المكوّنات لغة الصفحة واتجاهها، وتتحدث بها مع قارئات الشاشة. للعربية:
+
+</div>
+
+```html
+<html lang="ar" dir="rtl">
+```
+
+<div dir="rtl">
+
+وللإنجليزية:
+
+</div>
+
+```html
+<html lang="en">
+```
+
+<div dir="rtl">
+
+يتبع الوضع الداكن إعداد الجهاز من نفسه. ولتختاره أنت:
+
+</div>
+
+```html
+<html lang="ar" dir="rtl" data-theme="dark">
+```
+
+<div dir="rtl">
+
+## المكوّنات الخمسة والثلاثون
+
+| | |
+| --- | --- |
+| **الأفعال والتنقل** | [button](COMPONENTS.ar.md#button) · [segmented](COMPONENTS.ar.md#segmented) · [menu](COMPONENTS.ar.md#menu) · [tabs](COMPONENTS.ar.md#tabs) · [accordion](COMPONENTS.ar.md#accordion) · [steps](COMPONENTS.ar.md#steps) · [pagination](COMPONENTS.ar.md#pagination) · [breadcrumb](COMPONENTS.ar.md#breadcrumb) |
+| **النماذج** | [input](COMPONENTS.ar.md#input) · [otp](COMPONENTS.ar.md#otp) · [select](COMPONENTS.ar.md#select) · [radio](COMPONENTS.ar.md#radio) · [checkbox](COMPONENTS.ar.md#checkbox) · [switch](COMPONENTS.ar.md#switch) · [slider](COMPONENTS.ar.md#slider) · [stepper](COMPONENTS.ar.md#stepper) · [rating](COMPONENTS.ar.md#rating) · [textarea](COMPONENTS.ar.md#textarea) · [file-drop](COMPONENTS.ar.md#file-drop) |
+| **عرض البيانات** | [stat-card](COMPONENTS.ar.md#stat-card) · [card](COMPONENTS.ar.md#card) · [timeline](COMPONENTS.ar.md#timeline) · [empty-state](COMPONENTS.ar.md#empty-state) · [ring](COMPONENTS.ar.md#ring) · [number](COMPONENTS.ar.md#number) · [avatar](COMPONENTS.ar.md#avatar) · [badge](COMPONENTS.ar.md#badge) · [tag](COMPONENTS.ar.md#tag) · [skeleton](COMPONENTS.ar.md#skeleton) |
+| **الاستجابة** | [message](COMPONENTS.ar.md#message) · [toast](COMPONENTS.ar.md#toast) · [dialog](COMPONENTS.ar.md#dialog) · [progress](COMPONENTS.ar.md#progress) · [tooltip](COMPONENTS.ar.md#tooltip) · [spinner](COMPONENTS.ar.md#spinner) |
+
+## معلومات مفيدة
+
+</div>
+
+<details><summary dir="rtl"><b>نموذج كامل جاهز للنسخ</b></summary>
+
+<div dir="rtl">
 
 المكوّنات حقول حقيقية في النموذج: تُرسل معه، ولا يُرسل قبل ملء المطلوب، وتوضح ما ينقص.
 
@@ -272,20 +397,11 @@ dz-card::part(card) {
 </script>
 ```
 
+</details>
+
+<details><summary dir="rtl"><b>المتصفحات ولوحة المفاتيح والأمان</b></summary>
+
 <div dir="rtl">
-
-## 7. المكوّنات الخمسة والثلاثون
-
-![استخدام الصفحة: قوائم ورمز تحقق وشريط قيمة ولون آخر والوضع الفاتح والعربية](assets/demo.gif)
-
-| | |
-| --- | --- |
-| **الأفعال والتنقل** | [button](COMPONENTS.ar.md#button) · [segmented](COMPONENTS.ar.md#segmented) · [menu](COMPONENTS.ar.md#menu) · [tabs](COMPONENTS.ar.md#tabs) · [accordion](COMPONENTS.ar.md#accordion) · [steps](COMPONENTS.ar.md#steps) · [pagination](COMPONENTS.ar.md#pagination) · [breadcrumb](COMPONENTS.ar.md#breadcrumb) |
-| **النماذج** | [input](COMPONENTS.ar.md#input) · [otp](COMPONENTS.ar.md#otp) · [select](COMPONENTS.ar.md#select) · [radio](COMPONENTS.ar.md#radio) · [checkbox](COMPONENTS.ar.md#checkbox) · [switch](COMPONENTS.ar.md#switch) · [slider](COMPONENTS.ar.md#slider) · [stepper](COMPONENTS.ar.md#stepper) · [rating](COMPONENTS.ar.md#rating) · [textarea](COMPONENTS.ar.md#textarea) · [file-drop](COMPONENTS.ar.md#file-drop) |
-| **عرض البيانات** | [stat-card](COMPONENTS.ar.md#stat-card) · [card](COMPONENTS.ar.md#card) · [timeline](COMPONENTS.ar.md#timeline) · [empty-state](COMPONENTS.ar.md#empty-state) · [ring](COMPONENTS.ar.md#ring) · [number](COMPONENTS.ar.md#number) · [avatar](COMPONENTS.ar.md#avatar) · [badge](COMPONENTS.ar.md#badge) · [tag](COMPONENTS.ar.md#tag) · [skeleton](COMPONENTS.ar.md#skeleton) |
-| **الاستجابة** | [message](COMPONENTS.ar.md#message) · [toast](COMPONENTS.ar.md#toast) · [dialog](COMPONENTS.ar.md#dialog) · [progress](COMPONENTS.ar.md#progress) · [tooltip](COMPONENTS.ar.md#tooltip) · [spinner](COMPONENTS.ar.md#spinner) |
-
-## 8. معلومات مفيدة
 
 - **المتصفحات:** Chrome و Edge 123، و Firefox 129، و Safari 18، وما بعدها.
 - **لوحة المفاتيح وقارئات الشاشة:** كل مكوّن يعمل بلوحة المفاتيح وحدها، وله اسم وحالة تقرؤهما قارئات الشاشة. والحقل الذي ليس له عنوان ظاهر يأخذ اسمه من <code dir="ltr">aria-label</code>.
@@ -293,14 +409,37 @@ dz-card::part(card) {
 - **الأمان:** لا يُرسل شيء ولا يُحفظ ولا يُتتبع، ويعمل كل شيء مع سياسة أمان صارمة. التفاصيل في [SECURITY.md](SECURITY.md).
 - **العمل مع React على الخادم:** تعمل هذه النسخة في المتصفح. إذا كان تطبيقك يرسم الصفحات على الخادم أيضًا، فحمّل المكوّنات في المتصفح فقط.
 
-**إذا لم يظهر شيء**
+</div>
+
+</details>
+
+<details><summary dir="rtl"><b>إذا لم يظهر شيء</b></summary>
+
+<div dir="rtl">
 
 - **الوسوم تظهر نصًا عاديًا:** لم يُعثر على <code dir="ltr">dezuno.js</code>. تأكد من أن المجلد بجانب صفحتك اسمه <code dir="ltr">dezuno</code>.
 - **لا توجد ألوان:** ملف <code dir="ltr">theme.css</code> غير موجود، أو يأتي بعد ملف CSS الخاص بك.
 - **مكوّن يبتلع ما بعده:** لم يُغلق. اكتب <code dir="ltr">&lt;dz-input&gt;&lt;/dz-input&gt;</code> وليس <code dir="ltr">&lt;dz-input /&gt;</code>.
 - **رقم لا يعمل في React:** ضعه بين قوسين: <code dir="ltr">value={60}</code> وليس <code dir="ltr">value="60"</code>.
 
+</div>
+
+</details>
+
+<div dir="rtl">
+
 ## النسخة الكاملة
+
+</div>
+
+<p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/guide/end-ar-still.webp">
+  <img src="assets/guide/end-ar.webp" alt="الشخصية تغمز وتلوّح بجانب عبارة: والآن دورك أنت" width="100%">
+</picture>
+</p>
+
+<div dir="rtl">
 
 تستخدم نسخة Dezuno الكاملة الأسماء نفسها وإعداد اللون نفسه، فينتقل معك كل ما تبنيه هنا. وتضيف الجداول والرسوم البيانية والتقويم والمحادثة وصفحات جاهزة، مع Next.js و Angular وملف Figma. وهي متاحة عند الطلب.
 
