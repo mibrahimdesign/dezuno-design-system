@@ -1,6 +1,10 @@
 version: 2
 updates:
   - package-ecosystem: npm
+    # A new major version is a decision, not a routine.
+    ignore:
+      - dependency-name: '*'
+        update-types: ['version-update:semver-major']
     directory: /
     schedule:
       interval: weekly
