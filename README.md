@@ -11,7 +11,7 @@
 
 35 components for HTML and React. Light and dark, English and Arabic.
 
-[**العربية**](README.ar.md) · [Every component](COMPONENTS.md) · [Security](SECURITY.md) · [Your opinion](https://github.com/mibrahimdesign/dezuno-design-system/issues/new/choose)
+[**Try it live**](https://mibrahimdesign.github.io/dezuno-design-system/) · [**العربية**](README.ar.md) · [Every component](COMPONENTS.md) · [Security](SECURITY.md) · [Your opinion](https://github.com/mibrahimdesign/dezuno-design-system/issues/new/choose)
 
 </div>
 

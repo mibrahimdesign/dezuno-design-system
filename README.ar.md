@@ -11,7 +11,7 @@
 
 35 مكوّنًا لـ HTML و React. فاتح وداكن، وعربي وإنجليزي.
 
-[كل المكوّنات](COMPONENTS.ar.md) · [الأمان](SECURITY.md) · [رأيك](https://github.com/mibrahimdesign/dezuno-design-system/issues/new/choose) · [**English**](README.md)
+[**جرّبه الآن**](https://mibrahimdesign.github.io/dezuno-design-system/) · [كل المكوّنات](COMPONENTS.ar.md) · [الأمان](SECURITY.md) · [رأيك](https://github.com/mibrahimdesign/dezuno-design-system/issues/new/choose) · [**English**](README.md)
 
 </div>
 
