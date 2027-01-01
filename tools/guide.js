@@ -43,7 +43,7 @@ document.querySelector('dz-select').addEventListener('change', (event) => {
   ar: {
     file: 'COMPONENTS.ar.md',
     title: 'كل المكوّنات وخياراتها',
-    intro: `[English](COMPONENTS.md) · [العودة إلى البداية](README.ar.md)
+    intro: `[العودة إلى البداية](README.ar.md) · [English](COMPONENTS.md)
 
 يعرض كل جزء هنا فائدة المكوّن والكود الخاص به وجميع خياراته. ويمكنك أيضًا في صفحة المشروع أن تضغط على اسم أي مكوّن وتشغّل خياراته بنفسك، فيتغير الكود معك.
 
@@ -64,7 +64,7 @@ const button = document.querySelector('dz-button');
 button.loading = true;
 \`\`\`
 
-**slot** هو مكان داخل المكوّن تضع فيه شيئًا من عندك، مثل أيقونة. و **event** هو حدث يخبر صفحتك بما فعله المستخدم. وفي React يُكتب الحدث مسبوقًا بـ on: فيصبح \`change\` هو \`onChange\`، و \`complete\` هو \`onComplete\`.
+كل **slot** مكان داخل المكوّن تضع فيه شيئًا من عندك، مثل أيقونة. وكل **event** حدث يخبر صفحتك بما فعله المستخدم. وفي React يُكتب الحدث مسبوقًا بـ on: فيصبح \`change\` هو \`onChange\`، و \`complete\` هو \`onComplete\`.
 
 \`\`\`js
 document.querySelector('dz-select').addEventListener('change', (event) => {
@@ -107,8 +107,8 @@ for (const [language, w] of Object.entries(words)) {
   const side = language === 'ar' ? turn : (text) => text;
   const picture = language === 'ar' ? 'ar-' : '';
   const part = (item) => {
-    const out = [`### ${item.name}`, item[language]];
-    out.push(`<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/${item.name}-${picture}dark.webp"><img src="assets/parts/${item.name}-${picture}light.webp" alt="" width="${widthOf(item.name + (picture && '-ar'))}"></picture>`);
+    const out = [language === 'ar' ? `<h3 align="right">${item.name}</h3>` : `### ${item.name}`, item[language]];
+    out.push(`${language === 'ar' ? '<p align="right">' : ''}<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/${item.name}-${picture}dark.webp"><img src="assets/parts/${item.name}-${picture}light.webp" alt="" width="${widthOf(item.name + (picture && '-ar'))}"></picture>${language === 'ar' ? '</p>' : ''}`);
     if (item.call) out.push(`\`\`\`js\nDezuno.${translate(item.call)}\n\`\`\``, `<details><summary${language === 'ar' ? ' dir="rtl"' : ''}>${w.react}</summary>\n\n\`\`\`js\nimport { toast } from 'dezuno-design-system/react';\n\n${translate(item.call)}\n\`\`\`\n\n</details>`);
     else {
       const example = translate(item.example);

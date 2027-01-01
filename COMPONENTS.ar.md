@@ -2,7 +2,7 @@
 
 # كل المكوّنات وخياراتها
 
-[English](COMPONENTS.md) · [العودة إلى البداية](README.ar.md)
+[العودة إلى البداية](README.ar.md) · [English](COMPONENTS.md)
 
 يعرض كل جزء هنا فائدة المكوّن والكود الخاص به وجميع خياراته. ويمكنك أيضًا في صفحة المشروع أن تضغط على اسم أي مكوّن وتشغّل خياراته بنفسك، فيتغير الكود معك.
 
@@ -27,7 +27,7 @@ button.loading = true;
 
 <div dir="rtl">
 
-**slot** هو مكان داخل المكوّن تضع فيه شيئًا من عندك، مثل أيقونة. و **event** هو حدث يخبر صفحتك بما فعله المستخدم. وفي React يُكتب الحدث مسبوقًا بـ on: فيصبح <code dir="ltr">change</code> هو <code dir="ltr">onChange</code>، و <code dir="ltr">complete</code> هو <code dir="ltr">onComplete</code>.
+كل **slot** مكان داخل المكوّن تضع فيه شيئًا من عندك، مثل أيقونة. وكل **event** حدث يخبر صفحتك بما فعله المستخدم. وفي React يُكتب الحدث مسبوقًا بـ on: فيصبح <code dir="ltr">change</code> هو <code dir="ltr">onChange</code>، و <code dir="ltr">complete</code> هو <code dir="ltr">onComplete</code>.
 
 </div>
 
@@ -48,11 +48,11 @@ document.querySelector('dz-select').addEventListener('change', (event) => {
 
 ## الأفعال والتنقل
 
-### button
+<h3 align="right">button</h3>
 
 ينفّذ إجراءً في الصفحة نفسها. للانتقال إلى صفحة أخرى استخدم رابطًا.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/button-ar-dark.webp"><img src="assets/parts/button-ar-light.webp" alt="" width="528"></picture>
+<p align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/button-ar-dark.webp"><img src="assets/parts/button-ar-light.webp" alt="" width="528"></picture></p>
 
 </div>
 
@@ -94,11 +94,11 @@ export const Example = () => (
 | --- | --- |
 | <code dir="ltr">click</code> | عند الضغط |
 
-### segmented
+<h3 align="right">segmented</h3>
 
 اختيار واحد من خيارين إلى خمسة، كلها ظاهرة.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/segmented-ar-dark.webp"><img src="assets/parts/segmented-ar-light.webp" alt="" width="242"></picture>
+<p align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/segmented-ar-dark.webp"><img src="assets/parts/segmented-ar-light.webp" alt="" width="242"></picture></p>
 
 </div>
 
@@ -149,11 +149,11 @@ export const Example = () => (
 | <code dir="ltr">input</code> | مع كل تغيير أثناء الكتابة أو السحب |
 | <code dir="ltr">change</code> | عند اعتماد القيمة الجديدة |
 
-### menu
+<h3 align="right">menu</h3>
 
 قائمة إجراءات قصيرة خلف زر.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/menu-ar-dark.webp"><img src="assets/parts/menu-ar-light.webp" alt="" width="310"></picture>
+<p align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/menu-ar-dark.webp"><img src="assets/parts/menu-ar-light.webp" alt="" width="310"></picture></p>
 
 </div>
 
@@ -214,11 +214,11 @@ export const Example = () => (
 | --- | --- |
 | <code dir="ltr">click</code> | على العنصر الذي اختير |
 
-### tabs
+<h3 align="right">tabs</h3>
 
 أجزاء من صفحة واحدة، يظهر منها جزء في كل مرة. للتبويب ولوحته القيمة نفسها.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/tabs-ar-dark.webp"><img src="assets/parts/tabs-ar-light.webp" alt="" width="434"></picture>
+<p align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/tabs-ar-dark.webp"><img src="assets/parts/tabs-ar-light.webp" alt="" width="434"></picture></p>
 
 </div>
 
@@ -272,11 +272,11 @@ export const Example = () => (
 | --- | --- |
 | <code dir="ltr">change</code> | عند اعتماد القيمة الجديدة |
 
-### accordion
+<h3 align="right">accordion</h3>
 
 عنوان يفتح النص الذي تحته.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/accordion-ar-dark.webp"><img src="assets/parts/accordion-ar-light.webp" alt="" width="434"></picture>
+<p align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/accordion-ar-dark.webp"><img src="assets/parts/accordion-ar-light.webp" alt="" width="434"></picture></p>
 
 </div>
 
@@ -312,11 +312,11 @@ export const Example = () => (
 | --- | --- |
 | <code dir="ltr">toggle</code> | عند الفتح أو الإغلاق |
 
-### steps
+<h3 align="right">steps</h3>
 
 موضع المستخدم في مهمة من عدة مراحل.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/steps-ar-dark.webp"><img src="assets/parts/steps-ar-light.webp" alt="" width="530"></picture>
+<p align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/steps-ar-dark.webp"><img src="assets/parts/steps-ar-light.webp" alt="" width="530"></picture></p>
 
 </div>
 
@@ -358,11 +358,11 @@ export const Example = () => (
 | <code dir="ltr">heading</code> | نص |  | اسمها |
 | <code dir="ltr">help</code> | نص |  | سطر قصير تحتها |
 
-### pagination
+<h3 align="right">pagination</h3>
 
 صفحات قائمة طويلة.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/pagination-ar-dark.webp"><img src="assets/parts/pagination-ar-light.webp" alt="" width="442"></picture>
+<p align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/pagination-ar-dark.webp"><img src="assets/parts/pagination-ar-light.webp" alt="" width="442"></picture></p>
 
 </div>
 
@@ -394,11 +394,11 @@ export const Example = () => (
 | --- | --- |
 | <code dir="ltr">change</code> | عند اختيار صفحة أخرى، واقرأ page |
 
-### breadcrumb
+<h3 align="right">breadcrumb</h3>
 
 الطريق من الصفحة الرئيسية إلى هنا، والأخير هو الصفحة الحالية.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/breadcrumb-ar-dark.webp"><img src="assets/parts/breadcrumb-ar-light.webp" alt="" width="292"></picture>
+<p align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/breadcrumb-ar-dark.webp"><img src="assets/parts/breadcrumb-ar-light.webp" alt="" width="292"></picture></p>
 
 </div>
 
@@ -434,11 +434,11 @@ export const Example = () => (
 
 ## النماذج
 
-### input
+<h3 align="right">input</h3>
 
 سطر واحد من النص.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/input-ar-dark.webp"><img src="assets/parts/input-ar-light.webp" alt="" width="434"></picture>
+<p align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/input-ar-dark.webp"><img src="assets/parts/input-ar-light.webp" alt="" width="434"></picture></p>
 
 </div>
 
@@ -488,11 +488,11 @@ export const Example = () => (
 | <code dir="ltr">input</code> | مع كل تغيير أثناء الكتابة أو السحب |
 | <code dir="ltr">change</code> | عند اعتماد القيمة الجديدة |
 
-### otp
+<h3 align="right">otp</h3>
 
 رمز مرسل في رسالة. يعرض جواب الخادم ولا يقرر بنفسه.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/otp-ar-dark.webp"><img src="assets/parts/otp-ar-light.webp" alt="" width="378"></picture>
+<p align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/otp-ar-dark.webp"><img src="assets/parts/otp-ar-light.webp" alt="" width="378"></picture></p>
 
 </div>
 
@@ -544,11 +544,11 @@ export const Example = () => (
 | <code dir="ltr">input</code> | مع كل تغيير أثناء الكتابة أو السحب |
 | <code dir="ltr">change</code> | عند اعتماد القيمة الجديدة |
 
-### select
+<h3 align="right">select</h3>
 
 اختيار واحد من خيارات كثيرة.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/select-ar-dark.webp"><img src="assets/parts/select-ar-light.webp" alt="" width="434"></picture>
+<p align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/select-ar-dark.webp"><img src="assets/parts/select-ar-light.webp" alt="" width="434"></picture></p>
 
 </div>
 
@@ -604,11 +604,11 @@ export const Example = () => (
 | <code dir="ltr">input</code> | مع كل تغيير أثناء الكتابة أو السحب |
 | <code dir="ltr">change</code> | عند اعتماد القيمة الجديدة |
 
-### radio
+<h3 align="right">radio</h3>
 
 اختيار واحد من عدد قليل، مع مكان للتوضيح.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/radio-ar-dark.webp"><img src="assets/parts/radio-ar-light.webp" alt="" width="261"></picture>
+<p align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/radio-ar-dark.webp"><img src="assets/parts/radio-ar-light.webp" alt="" width="261"></picture></p>
 
 </div>
 
@@ -660,11 +660,11 @@ export const Example = () => (
 | <code dir="ltr">input</code> | مع كل تغيير أثناء الكتابة أو السحب |
 | <code dir="ltr">change</code> | عند اعتماد القيمة الجديدة |
 
-### checkbox
+<h3 align="right">checkbox</h3>
 
 نعم أو لا، أو عدة اختيارات من قائمة. نصه يُكتب بين الوسمين.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/checkbox-ar-dark.webp"><img src="assets/parts/checkbox-ar-light.webp" alt="" width="260"></picture>
+<p align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/checkbox-ar-dark.webp"><img src="assets/parts/checkbox-ar-light.webp" alt="" width="260"></picture></p>
 
 </div>
 
@@ -703,11 +703,11 @@ export const Example = () => (
 | <code dir="ltr">input</code> | مع كل تغيير أثناء الكتابة أو السحب |
 | <code dir="ltr">change</code> | عند اعتماد القيمة الجديدة |
 
-### switch
+<h3 align="right">switch</h3>
 
 يشغّل إعدادًا أو يوقفه في الحال.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/switch-ar-dark.webp"><img src="assets/parts/switch-ar-light.webp" alt="" width="242"></picture>
+<p align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/switch-ar-dark.webp"><img src="assets/parts/switch-ar-light.webp" alt="" width="242"></picture></p>
 
 </div>
 
@@ -745,11 +745,11 @@ export const Example = () => (
 | <code dir="ltr">input</code> | مع كل تغيير أثناء الكتابة أو السحب |
 | <code dir="ltr">change</code> | عند اعتماد القيمة الجديدة |
 
-### slider
+<h3 align="right">slider</h3>
 
 قيمة لا يلزم أن تكون دقيقة.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/slider-ar-dark.webp"><img src="assets/parts/slider-ar-light.webp" alt="" width="434"></picture>
+<p align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/slider-ar-dark.webp"><img src="assets/parts/slider-ar-light.webp" alt="" width="434"></picture></p>
 
 </div>
 
@@ -791,11 +791,11 @@ export const Example = () => (
 | <code dir="ltr">input</code> | مع كل تغيير أثناء الكتابة أو السحب |
 | <code dir="ltr">change</code> | عند اعتماد القيمة الجديدة |
 
-### stepper
+<h3 align="right">stepper</h3>
 
 رقم صغير، مثل الكمية.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/stepper-ar-dark.webp"><img src="assets/parts/stepper-ar-light.webp" alt="" width="242"></picture>
+<p align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/stepper-ar-dark.webp"><img src="assets/parts/stepper-ar-light.webp" alt="" width="242"></picture></p>
 
 </div>
 
@@ -835,11 +835,11 @@ export const Example = () => (
 | <code dir="ltr">input</code> | مع كل تغيير أثناء الكتابة أو السحب |
 | <code dir="ltr">change</code> | عند اعتماد القيمة الجديدة |
 
-### rating
+<h3 align="right">rating</h3>
 
 نجوم للتقييم أو للعرض.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/rating-ar-dark.webp"><img src="assets/parts/rating-ar-light.webp" alt="" width="242"></picture>
+<p align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/rating-ar-dark.webp"><img src="assets/parts/rating-ar-light.webp" alt="" width="242"></picture></p>
 
 </div>
 
@@ -878,11 +878,11 @@ export const Example = () => (
 | <code dir="ltr">input</code> | مع كل تغيير أثناء الكتابة أو السحب |
 | <code dir="ltr">change</code> | عند اعتماد القيمة الجديدة |
 
-### textarea
+<h3 align="right">textarea</h3>
 
 عدة أسطر، ويكبر مع النص.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/textarea-ar-dark.webp"><img src="assets/parts/textarea-ar-light.webp" alt="" width="434"></picture>
+<p align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/textarea-ar-dark.webp"><img src="assets/parts/textarea-ar-light.webp" alt="" width="434"></picture></p>
 
 </div>
 
@@ -923,11 +923,11 @@ export const Example = () => (
 | <code dir="ltr">input</code> | مع كل تغيير أثناء الكتابة أو السحب |
 | <code dir="ltr">change</code> | عند اعتماد القيمة الجديدة |
 
-### file-drop
+<h3 align="right">file-drop</h3>
 
 ملفات بالسحب أو بالاختيار. افحصها مرة أخرى على الخادم.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/file-drop-ar-dark.webp"><img src="assets/parts/file-drop-ar-light.webp" alt="" width="434"></picture>
+<p align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/file-drop-ar-dark.webp"><img src="assets/parts/file-drop-ar-light.webp" alt="" width="434"></picture></p>
 
 </div>
 
@@ -968,11 +968,11 @@ export const Example = () => (
 
 ## عرض البيانات
 
-### stat-card
+<h3 align="right">stat-card</h3>
 
 رقم واحد في لوحة المتابعة، مع تغيّره ومساره.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/stat-card-ar-dark.webp"><img src="assets/parts/stat-card-ar-light.webp" alt="" width="434"></picture>
+<p align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/stat-card-ar-dark.webp"><img src="assets/parts/stat-card-ar-light.webp" alt="" width="434"></picture></p>
 
 </div>
 
@@ -1009,11 +1009,11 @@ export const Example = () => (
 | --- | --- |
 | <code dir="ltr">icon</code> | أيقونة بجانب العنوان |
 
-### card
+<h3 align="right">card</h3>
 
 يجمع ما ينتمي بعضه إلى بعض في مكان واحد.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/card-ar-dark.webp"><img src="assets/parts/card-ar-light.webp" alt="" width="434"></picture>
+<p align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/card-ar-dark.webp"><img src="assets/parts/card-ar-light.webp" alt="" width="434"></picture></p>
 
 </div>
 
@@ -1056,11 +1056,11 @@ export const Example = () => (
 | <code dir="ltr">subtitle</code> | سطر هادئ تحته |
 | <code dir="ltr">footer</code> | الأزرار |
 
-### timeline
+<h3 align="right">timeline</h3>
 
 ما حدث وما يحدث الآن وما سيأتي.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/timeline-ar-dark.webp"><img src="assets/parts/timeline-ar-light.webp" alt="" width="434"></picture>
+<p align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/timeline-ar-dark.webp"><img src="assets/parts/timeline-ar-light.webp" alt="" width="434"></picture></p>
 
 </div>
 
@@ -1103,11 +1103,11 @@ export const Example = () => (
 | --- | --- |
 | <code dir="ltr">icon</code> | أيقونتك بدل العلامة |
 
-### empty-state
+<h3 align="right">empty-state</h3>
 
 مكان لا شيء فيه بعد، وما يمكن فعله.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/empty-state-ar-dark.webp"><img src="assets/parts/empty-state-ar-light.webp" alt="" width="530"></picture>
+<p align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/empty-state-ar-dark.webp"><img src="assets/parts/empty-state-ar-light.webp" alt="" width="530"></picture></p>
 
 </div>
 
@@ -1143,11 +1143,11 @@ export const Example = () => (
 | --- | --- |
 | <code dir="ltr">actions</code> | زر أو زران |
 
-### ring
+<h3 align="right">ring</h3>
 
 جزء من كل. نصه يُكتب بين الوسمين.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/ring-ar-dark.webp"><img src="assets/parts/ring-ar-light.webp" alt="" width="322"></picture>
+<p align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/ring-ar-dark.webp"><img src="assets/parts/ring-ar-light.webp" alt="" width="322"></picture></p>
 
 </div>
 
@@ -1177,11 +1177,11 @@ export const Example = () => (
 | <code dir="ltr">size</code> | <code dir="ltr">small</code> <code dir="ltr">medium</code> <code dir="ltr">large</code> | <code dir="ltr">medium</code> | الحجم |
 | <code dir="ltr">label</code> | نص |  | اسمه لقارئات الشاشة |
 
-### number
+<h3 align="right">number</h3>
 
 رقم تتحرك خاناته إلى القيمة الجديدة.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/number-ar-dark.webp"><img src="assets/parts/number-ar-light.webp" alt="" width="242"></picture>
+<p align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/number-ar-dark.webp"><img src="assets/parts/number-ar-light.webp" alt="" width="242"></picture></p>
 
 </div>
 
@@ -1215,11 +1215,11 @@ export const Example = () => (
 | <code dir="ltr">format</code> | <code dir="ltr">number</code> <code dir="ltr">money</code> <code dir="ltr">percent</code> <code dir="ltr">short</code> | <code dir="ltr">number</code> | طريقة كتابته بحسب لغة الصفحة |
 | <code dir="ltr">currency</code> | نص | <code dir="ltr">EGP</code> | ثلاثة حروف مع money |
 
-### avatar
+<h3 align="right">avatar</h3>
 
 شخص: صورته أو أوائل حروف اسمه.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/avatar-ar-dark.webp"><img src="assets/parts/avatar-ar-light.webp" alt="" width="270"></picture>
+<p align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/avatar-ar-dark.webp"><img src="assets/parts/avatar-ar-light.webp" alt="" width="270"></picture></p>
 
 </div>
 
@@ -1248,11 +1248,11 @@ export const Example = () => (
 | <code dir="ltr">size</code> | <code dir="ltr">small</code> <code dir="ltr">medium</code> <code dir="ltr">large</code> | <code dir="ltr">medium</code> | الحجم |
 | <code dir="ltr">color</code> | <code dir="ltr">neutral</code> <code dir="ltr">blue</code> <code dir="ltr">teal</code> <code dir="ltr">green</code> <code dir="ltr">orange</code> <code dir="ltr">red</code> | <code dir="ltr">neutral</code> | الخلفية وراء الحروف |
 
-### badge
+<h3 align="right">badge</h3>
 
 حالة في كلمة واحدة.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/badge-ar-dark.webp"><img src="assets/parts/badge-ar-light.webp" alt="" width="459"></picture>
+<p align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/badge-ar-dark.webp"><img src="assets/parts/badge-ar-light.webp" alt="" width="459"></picture></p>
 
 </div>
 
@@ -1279,11 +1279,11 @@ export const Example = () => (
 | <code dir="ltr">variant</code> | <code dir="ltr">neutral</code> <code dir="ltr">primary</code> <code dir="ltr">info</code> <code dir="ltr">success</code> <code dir="ltr">warning</code> <code dir="ltr">error</code> | <code dir="ltr">neutral</code> | معنى اللون |
 | <code dir="ltr">look</code> | <code dir="ltr">light</code> <code dir="ltr">solid</code> | <code dir="ltr">light</code> | هادئ أو قوي |
 
-### tag
+<h3 align="right">tag</h3>
 
 عامل تصفية أو كلمة يمكن إزالتها.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/tag-ar-dark.webp"><img src="assets/parts/tag-ar-light.webp" alt="" width="337"></picture>
+<p align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/tag-ar-dark.webp"><img src="assets/parts/tag-ar-light.webp" alt="" width="337"></picture></p>
 
 </div>
 
@@ -1323,11 +1323,11 @@ export const Example = () => (
 | --- | --- |
 | <code dir="ltr">remove</code> | عند الإزالة، و preventDefault() يبقيه |
 
-### skeleton
+<h3 align="right">skeleton</h3>
 
 يحجز المكان أثناء التحميل.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/skeleton-ar-dark.webp"><img src="assets/parts/skeleton-ar-light.webp" alt="" width="434"></picture>
+<p align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/skeleton-ar-dark.webp"><img src="assets/parts/skeleton-ar-light.webp" alt="" width="434"></picture></p>
 
 </div>
 
@@ -1356,11 +1356,11 @@ export const Example = () => (
 
 ## الاستجابة
 
-### message
+<h3 align="right">message</h3>
 
 خبر يبقى في الصفحة إلى أن ينتهي أمره.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/message-ar-dark.webp"><img src="assets/parts/message-ar-light.webp" alt="" width="530"></picture>
+<p align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/message-ar-dark.webp"><img src="assets/parts/message-ar-light.webp" alt="" width="530"></picture></p>
 
 </div>
 
@@ -1402,11 +1402,11 @@ export const Example = () => (
 | --- | --- |
 | <code dir="ltr">close</code> | عند الإغلاق، و preventDefault() يبقيه |
 
-### toast
+<h3 align="right">toast</h3>
 
 رد قصير على ما فعله المستخدم. استدعاء واحد ولا يحتاج إلى وسم.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/toast-ar-dark.webp"><img src="assets/parts/toast-ar-light.webp" alt="" width="432"></picture>
+<p align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/toast-ar-dark.webp"><img src="assets/parts/toast-ar-light.webp" alt="" width="432"></picture></p>
 
 </div>
 
@@ -1444,11 +1444,11 @@ toast({
 | <code dir="ltr">action</code> | object |  | { label, run }: كلمة واحدة للضغط |
 | <code dir="ltr">duration</code> | رقم | <code dir="ltr">5000</code> | بالمللي ثانية، و 8000 مع action، و 0 يبقيه |
 
-### dialog
+<h3 align="right">dialog</h3>
 
 سؤال لا بد من إجابته أولًا.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/dialog-ar-dark.webp"><img src="assets/parts/dialog-ar-light.webp" alt="" width="520"></picture>
+<p align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/dialog-ar-dark.webp"><img src="assets/parts/dialog-ar-light.webp" alt="" width="520"></picture></p>
 
 </div>
 
@@ -1500,11 +1500,11 @@ export const Example = () => (
 | --- | --- |
 | <code dir="ltr">close</code> | عند الإغلاق |
 
-### progress
+<h3 align="right">progress</h3>
 
 مدى تقدّم ما يستغرق وقتًا.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/progress-ar-dark.webp"><img src="assets/parts/progress-ar-light.webp" alt="" width="434"></picture>
+<p align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/progress-ar-dark.webp"><img src="assets/parts/progress-ar-light.webp" alt="" width="434"></picture></p>
 
 </div>
 
@@ -1532,11 +1532,11 @@ export const Example = () => (
 | <code dir="ltr">label</code> | نص |  | ما الذي يحدث |
 | <code dir="ltr">indeterminate</code> | تشغيل / إيقاف | متوقف | المدة غير معروفة |
 
-### tooltip
+<h3 align="right">tooltip</h3>
 
 كلمات قليلة إضافية عن شيء واحد، وليست ضرورية.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/tooltip-ar-dark.webp"><img src="assets/parts/tooltip-ar-light.webp" alt="" width="242"></picture>
+<p align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/tooltip-ar-dark.webp"><img src="assets/parts/tooltip-ar-light.webp" alt="" width="242"></picture></p>
 
 </div>
 
@@ -1566,11 +1566,11 @@ export const Example = () => (
 | --- | --- | --- | --- |
 | <code dir="ltr">text</code> | نص |  | النص |
 
-### spinner
+<h3 align="right">spinner</h3>
 
 هناك ما يجري الآن.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/spinner-ar-dark.webp"><img src="assets/parts/spinner-ar-light.webp" alt="" width="242"></picture>
+<p align="right"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/spinner-ar-dark.webp"><img src="assets/parts/spinner-ar-light.webp" alt="" width="242"></picture></p>
 
 </div>
 
