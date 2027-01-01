@@ -232,7 +232,7 @@ The components are real form fields. They go with the form, wait for what is req
 ## 8. Good to know
 
 - **Browsers:** Chrome and Edge 123, Firefox 129, Safari 18, and newer.
-- **Keyboard and screen readers:** every component works with the keyboard alone, and has a name and a state for screen readers.
+- **Keyboard and screen readers:** every component works with the keyboard alone, and has a name and a state for screen readers. A field without a visible label takes its name from `aria-label`.
 - **Less motion:** people who ask their device for less motion get less.
 - **Safe:** nothing is sent, stored or tracked, and everything works under a strict security policy. See [SECURITY.md](SECURITY.md).
 - **React on a server:** this version runs in the browser. In an app that also draws on the server, load the components only in the browser.

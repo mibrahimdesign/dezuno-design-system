@@ -587,7 +587,7 @@
       }
     `]}};so([D()],lo.prototype,`look`,void 0),so([O()],lo.prototype,`filled`,void 0),j(`dz-card`,lo);var L=sr(class extends cr{constructor(e){if(super(e),e.type!==T.PROPERTY&&e.type!==T.ATTRIBUTE&&e.type!==T.BOOLEAN_ATTRIBUTE)throw Error("The `live` directive is not allowed on child or event bindings");if(e.strings!==void 0)throw Error("`live` bindings can only contain a single expression")}render(e){return e}update(e,[t]){if(t===b||t===x)return t;let n=e.element,r=e.name;if(e.type===T.PROPERTY){if(t===n[r])return b}else if(e.type===T.BOOLEAN_ATTRIBUTE){if(!!t===n.hasAttribute(r))return b}else if(e.type===T.ATTRIBUTE&&n.getAttribute(r)===t+``)return b;return ni(e),t}}),R=function(e,t,n,r){var i=arguments.length,a=i<3?t:r===null?r=Object.getOwnPropertyDescriptor(t,n):r,o;if(typeof Reflect==`object`&&typeof Reflect.decorate==`function`)a=Reflect.decorate(e,t,n,r);else for(var s=e.length-1;s>=0;s--)(o=e[s])&&(a=(i<3?o(a):i>3?o(t,n,a):o(t,n))||a);return i>3&&a&&Object.defineProperty(t,n,a),a},z=class extends w{static{this.formAssociated=!0}static{this.shadowRootOptions={...w.shadowRootOptions,delegatesFocus:!0}}constructor(){super(),this.label=``,this.help=``,this.error=``,this.name=``,this.required=!1,this.disabled=!1,this.refusal=``,this.internals=this.attachInternals(),this.showRefusal=e=>{e.preventDefault(),this.refusal=this.internals.validationMessage;let t=this.form?.querySelector(`:invalid:not(fieldset)`);t&&t!==this||this.focus()},this.addEventListener(`invalid`,this.showRefusal)}get form(){return this.internals.form}get validity(){return this.internals.validity}checkValidity(){return this.internals.checkValidity()}reportValidity(){return this.internals.reportValidity()}get control(){return this.renderRoot.querySelector(`input, textarea, select`)}focus(e){this.control?.focus(e)}get off(){return this.disabled||this.matches(`:disabled`)}formDisabledCallback(){queueMicrotask(()=>this.requestUpdate())}formResetCallback(){this.startAgain(),this.refusal=``}updated(e){this.tellForm()}tellForm(){let{control:e}=this;this.internals.setFormValue(this.formValue(),null),e&&(this.error?this.internals.setValidity({customError:!0},this.error,e):e.validity.valid?this.internals.setValidity({}):this.internals.setValidity(e.validity,this.reason(e),e),this.validity.valid&&(this.refusal=``))}reason({type:e,validity:t,validationMessage:n}){return t.valueMissing?P(this,e===`select-one`?`choose`:`missing`):t.typeMismatch&&e===`email`?P(this,`email`):t.typeMismatch&&e===`url`?P(this,`url`):n}answered(){this.refusal=``}pass(e){e.composed||this.dispatchEvent(new Event(e.type,{bubbles:!0}))}get wrong(){return this.error||this.refusal}drawLabel(e){return this.label?v`<label class="label" part="label" for=${e}>${this.label}${this.required?v`<span class="star" aria-hidden="true">*</span>`:x}</label>`:x}drawNote(){let{wrong:e}=this;return v`<div class="note ${e?`is-wrong`:``}" id="note" part="note" aria-live="polite" ?hidden=${!e&&!this.help}>
       ${e?M(`warning`):x}<span>${e||this.help}</span>
-    </div>`}get spokenRequired(){return P(this,`required`)}};R([D()],z.prototype,`label`,void 0),R([D()],z.prototype,`help`,void 0),R([D()],z.prototype,`error`,void 0),R([D({reflect:!0})],z.prototype,`name`,void 0),R([D({type:Boolean,reflect:!0})],z.prototype,`required`,void 0),R([D({type:Boolean,reflect:!0})],z.prototype,`disabled`,void 0),R([O()],z.prototype,`refusal`,void 0);var B=o`
+    </div>`}get spokenName(){return!this.label&&this.ariaLabel||x}get spokenRequired(){return P(this,`required`)}};R([D()],z.prototype,`label`,void 0),R([D()],z.prototype,`help`,void 0),R([D()],z.prototype,`error`,void 0),R([D({reflect:!0})],z.prototype,`name`,void 0),R([D({type:Boolean,reflect:!0})],z.prototype,`required`,void 0),R([D({type:Boolean,reflect:!0})],z.prototype,`disabled`,void 0),R([O()],z.prototype,`refusal`,void 0);var B=o`
   :host {
     display: block;
   }
@@ -1317,6 +1317,7 @@
           ?disabled=${this.off}
           ?readonly=${this.readonly}
           aria-invalid=${this.wrong?`true`:x}
+          aria-label=${this.spokenName}
           aria-describedby="note"
           @input=${this.typed}
           @change=${this.pass}
@@ -2315,6 +2316,7 @@
           ?required=${this.required}
           ?disabled=${this.off}
           aria-invalid=${this.wrong?`true`:x}
+          aria-label=${this.spokenName}
           aria-describedby="note"
           @change=${this.chosen}
         ></select>
@@ -2467,6 +2469,7 @@
           .value=${L(String(this.value))}
           ?disabled=${this.off}
           aria-valuetext=${this.unit?this.written:x}
+          aria-label=${this.spokenName}
           aria-describedby="note"
           @input=${this.slide}
           @keydown=${this.key}
@@ -2718,6 +2721,7 @@
           aria-valuemin=${this.min}
           aria-valuemax=${this.max}
           aria-invalid=${this.wrong?`true`:x}
+          aria-label=${this.spokenName}
           aria-describedby="note"
           @input=${e=>e.stopPropagation()}
           @change=${e=>this.set(Number.parseFloat(e.target.value))}
@@ -3173,6 +3177,7 @@
           ?disabled=${this.off}
           ?readonly=${this.readonly}
           aria-invalid=${this.wrong?`true`:x}
+          aria-label=${this.spokenName}
           aria-describedby="note"
           @input=${this.typed}
           @change=${this.pass}
@@ -3608,7 +3613,7 @@ ${this.part.options.flatMap(([e,t,n])=>{let r=this.values.get(e);return e===`act
 `)}
 });`;return this.react?`import { toast } from "dezuno-design-system/react";
 
-${e}`:`Dezuno.${e}`}let e=this.model.innerHTML.replaceAll(`=""`,``);return this.react?e.replace(/<(\/?)(dz-[\w-]+)([^>]*)>/g,(e,t,n,r)=>{let i=r.replace(/([\w-]+)="([^"]*)"/g,(e,t,r)=>rh.get(n)?.get(t)===`number`?`${t}={${r}}`:e);return`<${t}${n.replace(/(^|-)(\w)/g,(e,t,n)=>n.toUpperCase())}${i}>`}):e}control([e,t,n],r){let i=this.values.get(e)??n,a=n=>{n.stopPropagation();let r=n.currentTarget;this.set(e,t===`yes`?r.checked:String(r.value))};return t===`yes`?v`<dz-switch label=${e} .checked=${i===!0} @change=${a}></dz-switch>`:t===`number`?v`<dz-stepper max="1000000" .value=${Number(i)||0} @change=${a}></dz-stepper>`:t===`text`?v`<dz-input size="small" .value=${String(i)} @input=${a}></dz-input>`:v`<dz-select size="small" .value=${String(i)} @change=${a}>${t.split(`|`).map(e=>v`<dz-option value=${e}>${e||r.try.empty}</dz-option>`)}</dz-select>`}draw(e,t){let{part:n}=this,r=this.language===`ar`?2:1,i=n.options.filter(([e])=>!oh[n.name]?.includes(e)),a=(e,t)=>t?.length?v`<h3>${e}</h3><dl>${t.map(e=>v`<div><dt><code dir="ltr">${e[0]}</code></dt><dd>${e[r]}</dd></div>`)}</dl>`:x;return v`
+${e}`:`Dezuno.${e}`}let e=this.model.innerHTML.replaceAll(`=""`,``);return this.react?e.replace(/<(\/?)(dz-[\w-]+)([^>]*)>/g,(e,t,n,r)=>{let i=r.replace(/([\w-]+)="([^"]*)"/g,(e,t,r)=>rh.get(n)?.get(t)===`number`?`${t}={${r}}`:e);return`<${t}${n.replace(/(^|-)(\w)/g,(e,t,n)=>n.toUpperCase())}${i}>`}):e}control([e,t,n],r){let i=this.values.get(e)??n,a=n=>{n.stopPropagation();let r=n.currentTarget;this.set(e,t===`yes`?r.checked:String(r.value))};return t===`yes`?v`<dz-switch label=${e} .checked=${i===!0} @change=${a}></dz-switch>`:t===`number`?v`<dz-stepper aria-label=${e} max="1000000" .value=${Number(i)||0} @change=${a}></dz-stepper>`:t===`text`?v`<dz-input aria-label=${e} size="small" .value=${String(i)} @input=${a}></dz-input>`:v`<dz-select aria-label=${e} size="small" .value=${String(i)} @change=${a}>${t.split(`|`).map(e=>v`<dz-option value=${e}>${e||r.try.empty}</dz-option>`)}</dz-select>`}draw(e,t){let{part:n}=this,r=this.language===`ar`?2:1,i=n.options.filter(([e])=>!oh[n.name]?.includes(e)),a=(e,t)=>t?.length?v`<h3>${e}</h3><dl>${t.map(e=>v`<div><dt><code dir="ltr">${e[0]}</code></dt><dd>${e[r]}</dd></div>`)}</dl>`:x;return v`
       <p class="try-what">${n[this.language]}</p>
       <div class="try">
         <div class="try-seen">

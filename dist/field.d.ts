@@ -50,6 +50,8 @@ export declare abstract class Field extends LitElement {
     protected drawLabel(target: string): TemplateResult | typeof nothing;
     /** One line under the field. The error takes the place of the help. */
     protected drawNote(): TemplateResult;
+    /** A field without a visible label takes its name from `aria-label` on the tag. */
+    protected get spokenName(): string | typeof nothing;
     protected get spokenRequired(): string;
 }
 export declare const fieldStyles: import("lit").CSSResult;

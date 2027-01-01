@@ -587,7 +587,7 @@ var Dezuno=(function(e){Object.defineProperty(e,Symbol.toStringTag,{value:`Modul
       }
     `]}};ca([E()],ua.prototype,`look`,void 0),ca([D()],ua.prototype,`filled`,void 0),A(`dz-card`,ua);var L={ATTRIBUTE:1,CHILD:2,PROPERTY:3,BOOLEAN_ATTRIBUTE:4,EVENT:5,ELEMENT:6},da=e=>(...t)=>({_$litDirective$:e,values:t}),eo=class{constructor(e){}get _$AU(){return this._$AM._$AU}_$AT(e,t,n){this._$Ct=e,this._$AM=t,this._$Ci=n}_$AS(e,t){return this.update(e,t)}update(e,t){return this.render(...t)}},{I:to}=ir,no=e=>e,ro=e=>e.strings===void 0,io=()=>document.createComment(``),ao=(e,t,n)=>{let r=e._$AA.parentNode,i=t===void 0?e._$AB:t._$AA;if(n===void 0)n=new to(r.insertBefore(io(),i),r.insertBefore(io(),i),e,e.options);else{let t=n._$AB.nextSibling,a=n._$AM,o=a!==e;if(o){let t;n._$AQ?.(e),n._$AM=e,n._$AP!==void 0&&(t=e._$AU)!==a._$AU&&n._$AP(t)}if(t!==i||o){let e=n._$AA;for(;e!==t;){let t=no(e).nextSibling;no(r).insertBefore(e,i),e=t}}}return n},R=(e,t,n=e)=>(e._$AI(t,n),e),oo={},so=(e,t=oo)=>e._$AH=t,co=e=>e._$AH,lo=e=>{e._$AR(),e._$AA.remove()},z=da(class extends eo{constructor(e){if(super(e),e.type!==L.PROPERTY&&e.type!==L.ATTRIBUTE&&e.type!==L.BOOLEAN_ATTRIBUTE)throw Error("The `live` directive is not allowed on child or event bindings");if(!ro(e))throw Error("`live` bindings can only contain a single expression")}render(e){return e}update(e,[t]){if(t===x||t===S)return t;let n=e.element,r=e.name;if(e.type===L.PROPERTY){if(t===n[r])return x}else if(e.type===L.BOOLEAN_ATTRIBUTE){if(!!t===n.hasAttribute(r))return x}else if(e.type===L.ATTRIBUTE&&n.getAttribute(r)===t+``)return x;return so(e),t}}),B=function(e,t,n,r){var i=arguments.length,a=i<3?t:r===null?r=Object.getOwnPropertyDescriptor(t,n):r,o;if(typeof Reflect==`object`&&typeof Reflect.decorate==`function`)a=Reflect.decorate(e,t,n,r);else for(var s=e.length-1;s>=0;s--)(o=e[s])&&(a=(i<3?o(a):i>3?o(t,n,a):o(t,n))||a);return i>3&&a&&Object.defineProperty(t,n,a),a},V=class extends T{static{this.formAssociated=!0}static{this.shadowRootOptions={...T.shadowRootOptions,delegatesFocus:!0}}constructor(){super(),this.label=``,this.help=``,this.error=``,this.name=``,this.required=!1,this.disabled=!1,this.refusal=``,this.internals=this.attachInternals(),this.showRefusal=e=>{e.preventDefault(),this.refusal=this.internals.validationMessage;let t=this.form?.querySelector(`:invalid:not(fieldset)`);t&&t!==this||this.focus()},this.addEventListener(`invalid`,this.showRefusal)}get form(){return this.internals.form}get validity(){return this.internals.validity}checkValidity(){return this.internals.checkValidity()}reportValidity(){return this.internals.reportValidity()}get control(){return this.renderRoot.querySelector(`input, textarea, select`)}focus(e){this.control?.focus(e)}get off(){return this.disabled||this.matches(`:disabled`)}formDisabledCallback(){queueMicrotask(()=>this.requestUpdate())}formResetCallback(){this.startAgain(),this.refusal=``}updated(e){this.tellForm()}tellForm(){let{control:e}=this;this.internals.setFormValue(this.formValue(),null),e&&(this.error?this.internals.setValidity({customError:!0},this.error,e):e.validity.valid?this.internals.setValidity({}):this.internals.setValidity(e.validity,this.reason(e),e),this.validity.valid&&(this.refusal=``))}reason({type:e,validity:t,validationMessage:n}){return t.valueMissing?P(this,e===`select-one`?`choose`:`missing`):t.typeMismatch&&e===`email`?P(this,`email`):t.typeMismatch&&e===`url`?P(this,`url`):n}answered(){this.refusal=``}pass(e){e.composed||this.dispatchEvent(new Event(e.type,{bubbles:!0}))}get wrong(){return this.error||this.refusal}drawLabel(e){return this.label?y`<label class="label" part="label" for=${e}>${this.label}${this.required?y`<span class="star" aria-hidden="true">*</span>`:S}</label>`:S}drawNote(){let{wrong:e}=this;return y`<div class="note ${e?`is-wrong`:``}" id="note" part="note" aria-live="polite" ?hidden=${!e&&!this.help}>
       ${e?j(`warning`):S}<span>${e||this.help}</span>
-    </div>`}get spokenRequired(){return P(this,`required`)}};B([E()],V.prototype,`label`,void 0),B([E()],V.prototype,`help`,void 0),B([E()],V.prototype,`error`,void 0),B([E({reflect:!0})],V.prototype,`name`,void 0),B([E({type:Boolean,reflect:!0})],V.prototype,`required`,void 0),B([E({type:Boolean,reflect:!0})],V.prototype,`disabled`,void 0),B([D()],V.prototype,`refusal`,void 0);var H=s`
+    </div>`}get spokenName(){return!this.label&&this.ariaLabel||S}get spokenRequired(){return P(this,`required`)}};B([E()],V.prototype,`label`,void 0),B([E()],V.prototype,`help`,void 0),B([E()],V.prototype,`error`,void 0),B([E({reflect:!0})],V.prototype,`name`,void 0),B([E({type:Boolean,reflect:!0})],V.prototype,`required`,void 0),B([E({type:Boolean,reflect:!0})],V.prototype,`disabled`,void 0),B([D()],V.prototype,`refusal`,void 0);var H=s`
   :host {
     display: block;
   }
@@ -1317,6 +1317,7 @@ var Dezuno=(function(e){Object.defineProperty(e,Symbol.toStringTag,{value:`Modul
           ?disabled=${this.off}
           ?readonly=${this.readonly}
           aria-invalid=${this.wrong?`true`:S}
+          aria-label=${this.spokenName}
           aria-describedby="note"
           @input=${this.typed}
           @change=${this.pass}
@@ -2315,6 +2316,7 @@ var Dezuno=(function(e){Object.defineProperty(e,Symbol.toStringTag,{value:`Modul
           ?required=${this.required}
           ?disabled=${this.off}
           aria-invalid=${this.wrong?`true`:S}
+          aria-label=${this.spokenName}
           aria-describedby="note"
           @change=${this.chosen}
         ></select>
@@ -2467,6 +2469,7 @@ var Dezuno=(function(e){Object.defineProperty(e,Symbol.toStringTag,{value:`Modul
           .value=${z(String(this.value))}
           ?disabled=${this.off}
           aria-valuetext=${this.unit?this.written:S}
+          aria-label=${this.spokenName}
           aria-describedby="note"
           @input=${this.slide}
           @keydown=${this.key}
@@ -2718,6 +2721,7 @@ var Dezuno=(function(e){Object.defineProperty(e,Symbol.toStringTag,{value:`Modul
           aria-valuemin=${this.min}
           aria-valuemax=${this.max}
           aria-invalid=${this.wrong?`true`:S}
+          aria-label=${this.spokenName}
           aria-describedby="note"
           @input=${e=>e.stopPropagation()}
           @change=${e=>this.set(Number.parseFloat(e.target.value))}
@@ -3173,6 +3177,7 @@ var Dezuno=(function(e){Object.defineProperty(e,Symbol.toStringTag,{value:`Modul
           ?disabled=${this.off}
           ?readonly=${this.readonly}
           aria-invalid=${this.wrong?`true`:S}
+          aria-label=${this.spokenName}
           aria-describedby="note"
           @input=${this.typed}
           @change=${this.pass}

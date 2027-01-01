@@ -85,6 +85,7 @@ export class DzSelect extends Field {
           ?required=${this.required}
           ?disabled=${this.off}
           aria-invalid=${this.wrong ? 'true' : nothing}
+          aria-label=${this.spokenName}
           aria-describedby="note"
           @change=${this.chosen}
         ></select>

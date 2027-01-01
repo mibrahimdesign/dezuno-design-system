@@ -71,6 +71,7 @@ export class DzStepper extends Field {
           aria-valuemin=${this.min}
           aria-valuemax=${this.max}
           aria-invalid=${this.wrong ? 'true' : nothing}
+          aria-label=${this.spokenName}
           aria-describedby="note"
           @input=${(event: Event) => event.stopPropagation()}
           @change=${(event: Event) => this.set(Number.parseFloat((event.target as HTMLInputElement).value))}

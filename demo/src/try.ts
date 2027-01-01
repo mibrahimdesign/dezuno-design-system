@@ -111,9 +111,9 @@ export class Trial {
       this.set(option, kind === 'yes' ? field.checked : String(field.value));
     };
     if (kind === 'yes') return html`<dz-switch label=${option} .checked=${value === true} @change=${on}></dz-switch>`;
-    if (kind === 'number') return html`<dz-stepper max="1000000" .value=${Number(value) || 0} @change=${on}></dz-stepper>`;
-    if (kind === 'text') return html`<dz-input size="small" .value=${String(value)} @input=${on}></dz-input>`;
-    return html`<dz-select size="small" .value=${String(value)} @change=${on}>${kind.split('|').map((choice) => html`<dz-option value=${choice}>${choice || w.try.empty}</dz-option>`)}</dz-select>`;
+    if (kind === 'number') return html`<dz-stepper aria-label=${option} max="1000000" .value=${Number(value) || 0} @change=${on}></dz-stepper>`;
+    if (kind === 'text') return html`<dz-input aria-label=${option} size="small" .value=${String(value)} @input=${on}></dz-input>`;
+    return html`<dz-select aria-label=${option} size="small" .value=${String(value)} @change=${on}>${kind.split('|').map((choice) => html`<dz-option value=${choice}>${choice || w.try.empty}</dz-option>`)}</dz-select>`;
   }
 
   draw(w: Words, copy: TemplateResult): TemplateResult {

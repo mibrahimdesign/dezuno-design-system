@@ -130,6 +130,11 @@ export abstract class Field extends LitElement {
     </div>`;
   }
 
+  /** A field without a visible label takes its name from `aria-label` on the tag. */
+  protected get spokenName(): string | typeof nothing {
+    return (!this.label && this.ariaLabel) || nothing;
+  }
+
   protected get spokenRequired(): string {
     return say(this, 'required');
   }

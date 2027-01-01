@@ -115,6 +115,10 @@ export class Field extends LitElement {
       ${wrong ? sign('warning') : nothing}<span>${wrong || this.help}</span>
     </div>`;
     }
+    /** A field without a visible label takes its name from `aria-label` on the tag. */
+    get spokenName() {
+        return (!this.label && this.ariaLabel) || nothing;
+    }
     get spokenRequired() {
         return say(this, 'required');
     }

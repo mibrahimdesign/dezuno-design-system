@@ -69,6 +69,7 @@ export class DzSlider extends Field {
           .value=${live(String(this.value))}
           ?disabled=${this.off}
           aria-valuetext=${this.unit ? this.written : nothing}
+          aria-label=${this.spokenName}
           aria-describedby="note"
           @input=${this.slide}
           @keydown=${this.key}

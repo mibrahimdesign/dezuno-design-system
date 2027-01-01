@@ -58,6 +58,7 @@ export class DzTextarea extends Field {
           ?disabled=${this.off}
           ?readonly=${this.readonly}
           aria-invalid=${this.wrong ? 'true' : nothing}
+          aria-label=${this.spokenName}
           aria-describedby="note"
           @input=${this.typed}
           @change=${this.pass}
