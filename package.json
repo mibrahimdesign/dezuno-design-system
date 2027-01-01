@@ -1,0 +1,81 @@
+{
+  "name": "dezuno-design-system",
+  "version": "0.1.0",
+  "description": "The essentials of an interface in one place: 35 components for HTML and React. Light and dark, English and Arabic, one brand color.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Mohamed Ibrahim",
+  "keywords": [
+    "design-system",
+    "web-components",
+    "react",
+    "rtl",
+    "arabic",
+    "dark-mode",
+    "ui"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./react": {
+      "types": "./dist/react.d.ts",
+      "default": "./dist/react.js"
+    },
+    "./bundle": "./dist/dezuno.js",
+    "./theme.css": "./dist/theme.css",
+    "./fonts.css": "./dist/fonts.css",
+    "./*": {
+      "types": "./dist/*.d.ts",
+      "default": "./dist/*.js"
+    }
+  },
+  "files": [
+    "dist",
+    "COMPONENTS.md",
+    "COMPONENTS.ar.md",
+    "NOTICE.md",
+    "SECURITY.md"
+  ],
+  "scripts": {
+    "build": "node tools/build.js",
+    "demo": "node tools/build.js && node tools/demo.js",
+    "dev": "npm run build && vite demo",
+    "guide": "node tools/guide.js",
+    "typecheck": "tsc --noEmit && tsc -p demo",
+    "security": "node tools/security.js && npm audit",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "@lit/react": "^1.0.8",
+    "lit": "^3.3.3"
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@fontsource-variable/readex-pro": "5.3.1",
+    "@types/react": "19.3.4",
+    "playwright": "1.63.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "typescript": "6.0.3",
+    "vite": "8.4.6"
+  },
+  "homepage": "https://github.com/mibrahimdesign/dezuno-design-system#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mibrahimdesign/dezuno-design-system.git"
+  },
+  "bugs": "https://github.com/mibrahimdesign/dezuno-design-system/issues",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "sideEffects": true
+}

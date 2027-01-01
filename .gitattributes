@@ -1,0 +1,7 @@
+* text=auto eol=lf
+dist/** linguist-generated
+docs/** linguist-generated
+COMPONENTS*.md linguist-generated
+*.webp binary
+*.gif binary
+*.woff2 binary

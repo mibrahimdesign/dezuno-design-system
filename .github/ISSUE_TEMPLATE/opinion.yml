@@ -1,0 +1,17 @@
+name: Your opinion · رأيك
+description: What you liked, what is missing, what did not work · ما أعجبك وما ينقصه وما لم يعمل
+body:
+  - type: textarea
+    id: opinion
+    attributes:
+      label: What would you like to say? · ماذا تود أن تقول؟
+    validations:
+      required: true
+  - type: input
+    id: component
+    attributes:
+      label: Which component? · أي مكوّن؟
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and device, for a fault · المتصفح والجهاز عند وجود خطأ

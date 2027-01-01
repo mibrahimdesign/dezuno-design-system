@@ -1,0 +1,112 @@
+// <dz-avatar>: a person or a team, as a picture or as the first letters of the name.
+import { LitElement, css, html, nothing } from 'lit';
+import type { PropertyValues, TemplateResult } from 'lit';
+import { property, state } from 'lit/decorators.js';
+import { base, oneOf } from './base.js';
+import { define } from './define.js';
+
+const sizes = ['medium', 'small', 'large'] as const;
+const colors = ['neutral', 'blue', 'teal', 'green', 'orange', 'red'] as const;
+
+export class DzAvatar extends LitElement {
+  @property() src = '';
+  @property() name = '';
+  @property() size: (typeof sizes)[number] = 'medium';
+
+  @property() color: (typeof colors)[number] = 'neutral';
+
+  @state() private broken = false;
+
+  protected override willUpdate(changed: PropertyValues): void {
+    if (changed.has('src')) this.broken = false;
+  }
+
+  /** Arabic letters join, so a small space keeps the two apart. */
+  private get letters(): string {
+    const words = this.name.trim().split(/\s+/).filter(Boolean);
+    const first = [words[0], words.length > 1 ? words.at(-1) : ''].map((word) => [...(word ?? '')][0] ?? '');
+    return first.join(/\p{Script=Arabic}/u.test(first[0] ?? '') ? '\u200c' : '').toUpperCase();
+  }
+
+  protected override render(): TemplateResult {
+    const picture = this.src && !this.broken;
+    return html`<span class="avatar ${oneOf(sizes, this.size)} ${oneOf(colors, this.color)}" part="avatar" role=${this.name ? 'img' : nothing} aria-label=${this.name || nothing}>
+      ${picture ? html`<img src=${this.src} alt="" @error=${() => (this.broken = true)} />` : this.letters}
+    </span>`;
+  }
+
+  static override styles = [
+    base,
+    css`
+      :host {
+        display: inline-flex;
+        vertical-align: middle;
+      }
+
+      .avatar {
+        display: grid;
+        place-items: center;
+        flex: none;
+        inline-size: var(--box);
+        block-size: var(--box);
+        overflow: hidden;
+        border-radius: 50%;
+        background-color: var(--soft);
+        color: var(--ink);
+        font-size: calc(var(--box) * 0.36);
+        font-weight: 600;
+        line-height: 1;
+      }
+
+      .small {
+        --box: 2rem;
+      }
+
+      .medium {
+        --box: 2.75rem;
+      }
+
+      .large {
+        --box: 4rem;
+      }
+
+      .neutral {
+        --soft: var(--dz-color-bg-neutral-active);
+        --ink: var(--dz-color-text-default);
+      }
+
+      .blue {
+        --soft: light-dark(#cadbfe, #113091);
+        --ink: light-dark(#113091, #cadbfe);
+      }
+
+      .teal {
+        --soft: light-dark(#b7e6e1, #014743);
+        --ink: light-dark(#014743, #b7e6e1);
+      }
+
+      .green {
+        --soft: light-dark(#bde7ca, #024a28);
+        --ink: light-dark(#024a28, #bde7ca);
+      }
+
+      .orange {
+        --soft: light-dark(#f2d6ac, #523702);
+        --ink: light-dark(#523702, #f2d6ac);
+      }
+
+      .red {
+        --soft: light-dark(#ffcec3, #740f00);
+        --ink: light-dark(#740f00, #ffcec3);
+      }
+
+      img {
+        inline-size: 100%;
+        block-size: 100%;
+        object-fit: cover;
+      }
+    `,
+  ];
+}
+
+define('dz-avatar', DzAvatar);

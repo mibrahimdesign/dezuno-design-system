@@ -1,0 +1,117 @@
+/*
+  Everything a project can change stands at the top. Set it on :root after this file:
+
+    :root { --dz-brand: #0b7a5b; }
+
+  The fills, texts, soft grounds and focus rings follow, in light and in dark.
+  The names are the same as in the full Dezuno, so what you write here keeps working there.
+*/
+:root,
+[data-brand] {
+  --dz-brand: #2a57d9;
+
+  /* Worked out from the one color. The lightness is limited, so text on it and with it stays readable. */
+  --dz-color-bg-brand: light-dark(
+    oklch(from var(--dz-brand) min(l, 0.515) c h),
+    oklch(from var(--dz-brand) max(l, 0.72) min(c, 0.15) h)
+  );
+  --dz-color-bg-brand-hover: light-dark(
+    oklch(from var(--dz-brand) calc(min(l, 0.515) - 0.07) c h),
+    oklch(from var(--dz-brand) calc(max(l, 0.72) + 0.07) min(c, 0.11) h)
+  );
+  --dz-color-bg-brand-active: light-dark(
+    oklch(from var(--dz-brand) calc(min(l, 0.515) - 0.14) c h),
+    oklch(from var(--dz-brand) calc(max(l, 0.72) + 0.14) min(c, 0.07) h)
+  );
+  --dz-color-bg-brand-soft: color-mix(in oklab, var(--dz-color-bg-brand) 12%, var(--dz-color-bg-default));
+  --dz-color-text-on-brand: light-dark(#ffffff, #17181d);
+  --dz-color-text-brand: light-dark(
+    oklch(from var(--dz-brand) min(l, 0.475) c h),
+    oklch(from var(--dz-brand) max(l, 0.74) min(c, 0.15) h)
+  );
+  --dz-color-border-focus: var(--dz-color-bg-brand);
+}
+
+:root {
+  color-scheme: light dark;
+
+  /* Grounds. */
+  --dz-color-bg-default: light-dark(#ffffff, #17181d);
+  --dz-color-bg-subtle: light-dark(#f6f7f9, #262930);
+  --dz-color-bg-neutral-hover: light-dark(#ebedf0, #262930);
+  --dz-color-bg-neutral-active: light-dark(#d8dbe1, #393d47);
+  --dz-color-bg-disabled: light-dark(#ebedf0, #262930);
+  --dz-color-bg-success: light-dark(#eefaf2, #013219);
+  --dz-color-bg-warning: light-dark(#fef6ea, #382500);
+  --dz-color-bg-danger: light-dark(#fff4f2, #510801);
+  --dz-color-bg-info: light-dark(#edfaf8, #02302d);
+  --dz-color-bg-danger-strong: light-dark(#b8260c, #f37760);
+  --dz-color-bg-danger-strong-hover: light-dark(#991801, #ffa795);
+  --dz-color-bg-danger-strong-active: light-dark(#740f00, #ffcec3);
+
+  /* Texts. */
+  --dz-color-text-default: light-dark(#17181d, #f6f7f9);
+  --dz-color-text-muted: light-dark(#616673, #9da1ae);
+  --dz-color-text-disabled: light-dark(#9da1ae, #616673);
+  --dz-color-text-success: light-dark(#046337, #91d3a7);
+  --dz-color-text-warning: light-dark(#6e4b03, #e4b977);
+  --dz-color-text-danger: light-dark(#991801, #ffa795);
+  --dz-color-text-info: light-dark(#04605a, #87d1ca);
+  --dz-color-text-on-danger-strong: light-dark(#ffffff, #17181d);
+
+  /* Lines. */
+  --dz-color-border-default: light-dark(#d8dbe1, #393d47);
+  --dz-color-border-strong: #7e8391;
+
+  /* The warm color of drawings. */
+  --dz-color-ochre-400: #cd9636;
+
+  /* Two colors of charts, strong enough for thin lines. */
+  --dz-chart-2: light-dark(#cc7a00, #cd8a1e);
+  --dz-chart-3: #07978f;
+
+  --dz-font-family-base: "Readex Pro Variable", "Readex Pro", system-ui, sans-serif;
+
+  --dz-radius-small: 0.25rem;
+  --dz-radius-medium: 0.5rem;
+  --dz-radius-large: 0.75rem;
+  --dz-radius-xlarge: 1.25rem;
+  --dz-radius-2xlarge: 1.5rem;
+  --dz-radius-full: 999rem;
+
+  /* Heights of what people press and fill in. */
+  --dz-size-control-small: 2rem;
+  --dz-size-control-medium: 2.5rem;
+  --dz-size-control-large: 3rem;
+
+  --dz-motion-duration-fast: 140ms;
+  --dz-motion-duration-normal: 260ms;
+  --dz-motion-duration-move: 320ms;
+  --dz-motion-duration-slow: 460ms;
+  --dz-motion-easing-standard: cubic-bezier(0.22, 0.82, 0.2, 1);
+  --dz-motion-easing-lively: cubic-bezier(0.34, 1.45, 0.5, 1);
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dz-motion-duration-fast: 0ms;
+    --dz-motion-duration-normal: 0ms;
+    --dz-motion-duration-move: 0ms;
+    --dz-motion-duration-slow: 0ms;
+  }
+}
+
+/* Before the code has loaded, nothing jumps and no window lies open on the page. */
+dz-dialog:not(:defined),
+dz-tab-panel:not(:defined),
+dz-option:not(:defined) {
+  display: none;
+}
