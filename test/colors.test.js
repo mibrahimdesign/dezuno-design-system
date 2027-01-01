@@ -1,12 +1,12 @@
 // One color is enough, whatever it is: the words stay readable on 504 brand colors, light and dark.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { chromium } from 'playwright';
+import playwright from 'playwright';
 import { serve } from './server.js';
 
 test('words on every brand color can be read', async () => {
   const server = await serve();
-  const browser = await chromium.launch();
+  const browser = await playwright[(process.env.BROWSERS ?? 'chromium').split(',')[0]].launch();
   try {
     const page = await browser.newPage();
     await page.goto(`${server.address}/test/page.html`);

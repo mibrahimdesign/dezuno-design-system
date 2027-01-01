@@ -45,7 +45,7 @@
     "guide": "node tools/guide.js",
     "typecheck": "tsc --noEmit && tsc -p demo",
     "security": "node tools/security.js && npm audit",
-    "test": "node --test test/*.test.js"
+    "test": "node --test --test-timeout=120000 test/*.test.js"
   },
   "dependencies": {
     "@lit/react": "^1.0.8",

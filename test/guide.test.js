@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
 import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { chromium } from 'playwright';
+import playwright from 'playwright';
 import { components, reactNames, tagOf, toArabic, toReact } from '../guide/components.js';
 import { serve } from './server.js';
 
@@ -14,13 +14,13 @@ let browser;
 let page;
 before(async () => {
   server = await serve();
-  browser = await chromium.launch();
+  browser = await playwright[(process.env.BROWSERS ?? 'chromium').split(',')[0]].launch();
   page = await browser.newPage();
   await page.goto(`${server.address}/test/page.html`);
 });
 after(async () => {
-  await browser.close();
-  server.close();
+  await browser?.close();
+  server?.close();
 });
 
 const tags = components.filter((part) => part.name !== 'toast').flatMap((part) => [[tagOf(part), part.options], ...(part.inside ?? [])]);
