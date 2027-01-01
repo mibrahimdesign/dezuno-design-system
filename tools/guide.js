@@ -84,6 +84,13 @@ const widthOf = (name) => {
   return existsSync(file) ? Math.round((readFileSync(file).readUInt16LE(26) & 0x3fff) / 2) : 320;
 };
 
+/** A page in Arabic reads from the right, but code does not, and a fence of code stands outside the turned part. */
+const turn = (text) => text.split(/(^<details[^]*?^<\/details>$|^```[^]*?^```$)/m).map((piece, index) => {
+  if (index % 2) return piece;
+  const code = piece.replace(/`([^`\n]+)`/g, (_, inside) => `<code dir="ltr">${inside.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;')}</code>`).trim();
+  return code && `<div dir="rtl">\n\n${code}\n\n</div>`;
+}).filter(Boolean).join('\n\n');
+
 const indent = (text) => text.replace(/^/gm, '    ');
 
 for (const [language, w] of Object.entries(words)) {
@@ -97,14 +104,16 @@ for (const [language, w] of Object.entries(words)) {
     return `${w.option}\n| --- | --- | --- | --- |\n${rows.join('\n')}`;
   };
   const lines = (head, list) => `${head}\n| --- | --- |\n${list.map((line) => `| \`${line[0]}\` | ${line[w.side]} |`).join('\n')}`;
+  const side = language === 'ar' ? turn : (text) => text;
+  const picture = language === 'ar' ? 'ar-' : '';
   const part = (item) => {
     const out = [`### ${item.name}`, item[language]];
-    out.push(`<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/${item.name}-dark.webp"><img src="assets/parts/${item.name}-light.webp" alt="" width="${widthOf(item.name)}"></picture>`);
-    if (item.call) out.push(`\`\`\`js\nDezuno.${translate(item.call)}\n\`\`\``, `<details><summary>${w.react}</summary>\n\n\`\`\`js\nimport { toast } from 'dezuno-design-system/react';\n\n${translate(item.call)}\n\`\`\`\n\n</details>`);
+    out.push(`<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/${item.name}-${picture}dark.webp"><img src="assets/parts/${item.name}-${picture}light.webp" alt="" width="${widthOf(item.name + (picture && '-ar'))}"></picture>`);
+    if (item.call) out.push(`\`\`\`js\nDezuno.${translate(item.call)}\n\`\`\``, `<details><summary${language === 'ar' ? ' dir="rtl"' : ''}>${w.react}</summary>\n\n\`\`\`js\nimport { toast } from 'dezuno-design-system/react';\n\n${translate(item.call)}\n\`\`\`\n\n</details>`);
     else {
       const example = translate(item.example);
       out.push(`\`\`\`html\n${example}\n${item.script ? `\n<script type="module">\n${item.script.replace(/^(?=.)/gm, '  ')}\n</script>\n` : ''}\`\`\``);
-      out.push(`<details><summary>${w.react}</summary>\n\n\`\`\`jsx\nimport { ${reactNames(example).join(', ')} } from 'dezuno-design-system/react';\n\nexport const Example = () => (\n${indent(toReact(example)).replace(/^ {4}/gm, '  ')}\n);\n\`\`\`\n\n</details>`);
+      out.push(`<details><summary${language === 'ar' ? ' dir="rtl"' : ''}>${w.react}</summary>\n\n\`\`\`jsx\nimport { ${reactNames(example).join(', ')} } from 'dezuno-design-system/react';\n\nexport const Example = () => (\n${indent(toReact(example)).replace(/^ {4}/gm, '  ')}\n);\n\`\`\`\n\n</details>`);
     }
     if (item.options.length) out.push(options(item.options));
     for (const [tag, list, slots] of item.inside ?? []) {
@@ -119,5 +128,5 @@ for (const [language, w] of Object.entries(words)) {
   const contents = groups.map(([name, items]) => `- **${name}**: ${items.map((item) => `[${item.name}](#${item.name})`).join(' · ')}`).join('\n');
   const body = groups.map(([name, items]) => `## ${name}\n\n${items.map(part).join('\n\n')}`).join('\n\n');
   const text = `# ${w.title}\n\n${w.intro}\n## ${language === 'ar' ? 'المحتويات' : 'Contents'}\n\n${contents}\n\n${body}\n`;
-  writeFileSync(join(import.meta.dirname, '..', w.file), text);
+  writeFileSync(join(import.meta.dirname, '..', w.file), side(text));
 }

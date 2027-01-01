@@ -1,3 +1,5 @@
+<div dir="rtl">
+
 # كل المكوّنات وخياراتها
 
 [English](COMPONENTS.md) · [العودة إلى البداية](README.ar.md)
@@ -10,24 +12,32 @@
 
 | النوع | في HTML | في React |
 | --- | --- | --- |
-| **تشغيل / إيقاف** | اكتب اسمه: `<dz-button loading>`، واحذفه لإيقافه. | `<DzButton loading>` أو `loading={busy}` |
-| **اختيار** | كلمة من الكلمات الموجودة في الجدول: `size="small"` | `size="small"` |
-| **نص أو رقم** | `label="المدينة"` و `value="60"` | `label="المدينة"` و `value={60}` |
+| **تشغيل / إيقاف** | اكتب اسمه: <code dir="ltr">&lt;dz-button loading&gt;</code>، واحذفه لإيقافه. | <code dir="ltr">&lt;DzButton loading&gt;</code> أو <code dir="ltr">loading={busy}</code> |
+| **اختيار** | كلمة من الكلمات الموجودة في الجدول: <code dir="ltr">size="small"</code> | <code dir="ltr">size="small"</code> |
+| **نص أو رقم** | <code dir="ltr">label="المدينة"</code> و <code dir="ltr">value="60"</code> | <code dir="ltr">label="المدينة"</code> و <code dir="ltr">value={60}</code> |
 
 ويمكن تغيير أي خيار لاحقًا من الكود بالاسم نفسه:
+
+</div>
 
 ```js
 const button = document.querySelector('dz-button');
 button.loading = true;
 ```
 
-**slot** هو مكان داخل المكوّن تضع فيه شيئًا من عندك، مثل أيقونة. و **event** هو حدث يخبر صفحتك بما فعله المستخدم. وفي React يُكتب الحدث مسبوقًا بـ on: فيصبح `change` هو `onChange`، و `complete` هو `onComplete`.
+<div dir="rtl">
+
+**slot** هو مكان داخل المكوّن تضع فيه شيئًا من عندك، مثل أيقونة. و **event** هو حدث يخبر صفحتك بما فعله المستخدم. وفي React يُكتب الحدث مسبوقًا بـ on: فيصبح <code dir="ltr">change</code> هو <code dir="ltr">onChange</code>، و <code dir="ltr">complete</code> هو <code dir="ltr">onComplete</code>.
+
+</div>
 
 ```js
 document.querySelector('dz-select').addEventListener('change', (event) => {
   console.log(event.target.value);
 });
 ```
+
+<div dir="rtl">
 
 ## المحتويات
 
@@ -42,13 +52,15 @@ document.querySelector('dz-select').addEventListener('change', (event) => {
 
 ينفّذ إجراءً في الصفحة نفسها. للانتقال إلى صفحة أخرى استخدم رابطًا.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/button-dark.webp"><img src="assets/parts/button-light.webp" alt="" width="564"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/button-ar-dark.webp"><img src="assets/parts/button-ar-light.webp" alt="" width="528"></picture>
+
+</div>
 
 ```html
 <dz-button variant="accent" size="large">حفظ التغييرات</dz-button>
 ```
 
-<details><summary>الكود نفسه في React</summary>
+<details><summary dir="rtl">الكود نفسه في React</summary>
 
 ```jsx
 import { DzButton } from 'dezuno-design-system/react';
@@ -60,31 +72,35 @@ export const Example = () => (
 
 </details>
 
+<div dir="rtl">
+
 | الخيار | النوع | القيمة الأولى | ما يفعله |
 | --- | --- | --- | --- |
-| `variant` | `primary` `accent` `secondary` `destructive` | `primary` | درجة الأهمية، و accent يأخذ لونك الأساسي |
-| `look` | `fill` `outline` `subtle` | `fill` | ممتلئ، أو بإطار فقط، أو نص فقط |
-| `size` | `small` `medium` `large` | `large` | الحجم |
-| `loading` | تشغيل / إيقاف | متوقف | مشغول: علامة دوران ولا يقبل ضغطة ثانية |
-| `disabled` | تشغيل / إيقاف | متوقف | غير متاح |
-| `block` | تشغيل / إيقاف | متوقف | بعرض المكان كله |
-| `type` | `button` `submit` `reset` | `button` | ما يفعله بالنموذج المحيط به |
-| `label` | نص |  | اسم لقارئات الشاشة إذا كان أيقونة فقط |
+| <code dir="ltr">variant</code> | <code dir="ltr">primary</code> <code dir="ltr">accent</code> <code dir="ltr">secondary</code> <code dir="ltr">destructive</code> | <code dir="ltr">primary</code> | درجة الأهمية، و accent يأخذ لونك الأساسي |
+| <code dir="ltr">look</code> | <code dir="ltr">fill</code> <code dir="ltr">outline</code> <code dir="ltr">subtle</code> | <code dir="ltr">fill</code> | ممتلئ، أو بإطار فقط، أو نص فقط |
+| <code dir="ltr">size</code> | <code dir="ltr">small</code> <code dir="ltr">medium</code> <code dir="ltr">large</code> | <code dir="ltr">large</code> | الحجم |
+| <code dir="ltr">loading</code> | تشغيل / إيقاف | متوقف | مشغول: علامة دوران ولا يقبل ضغطة ثانية |
+| <code dir="ltr">disabled</code> | تشغيل / إيقاف | متوقف | غير متاح |
+| <code dir="ltr">block</code> | تشغيل / إيقاف | متوقف | بعرض المكان كله |
+| <code dir="ltr">type</code> | <code dir="ltr">button</code> <code dir="ltr">submit</code> <code dir="ltr">reset</code> | <code dir="ltr">button</code> | ما يفعله بالنموذج المحيط به |
+| <code dir="ltr">label</code> | نص |  | اسم لقارئات الشاشة إذا كان أيقونة فقط |
 
 | slot | ما يوضع فيه |
 | --- | --- |
-| `start` | أيقونة قبل النص |
-| `end` | أيقونة بعد النص |
+| <code dir="ltr">start</code> | أيقونة قبل النص |
+| <code dir="ltr">end</code> | أيقونة بعد النص |
 
 | event | متى يحدث |
 | --- | --- |
-| `click` | عند الضغط |
+| <code dir="ltr">click</code> | عند الضغط |
 
 ### segmented
 
 اختيار واحد من خيارين إلى خمسة، كلها ظاهرة.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/segmented-dark.webp"><img src="assets/parts/segmented-light.webp" alt="" width="262"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/segmented-ar-dark.webp"><img src="assets/parts/segmented-ar-light.webp" alt="" width="242"></picture>
+
+</div>
 
 ```html
 <dz-segmented value="week" label="الفترة">
@@ -94,7 +110,7 @@ export const Example = () => (
 </dz-segmented>
 ```
 
-<details><summary>الكود نفسه في React</summary>
+<details><summary dir="rtl">الكود نفسه في React</summary>
 
 ```jsx
 import { DzSegment, DzSegmented } from 'dezuno-design-system/react';
@@ -110,32 +126,36 @@ export const Example = () => (
 
 </details>
 
-| الخيار | النوع | القيمة الأولى | ما يفعله |
-| --- | --- | --- | --- |
-| `value` | نص |  | قيمة الخيار المحدد |
-| `label` | نص |  | اسمه لقارئات الشاشة |
-
-**`<dz-segment>`**
+<div dir="rtl">
 
 | الخيار | النوع | القيمة الأولى | ما يفعله |
 | --- | --- | --- | --- |
-| `value` | نص |  | قيمته |
-| `disabled` | تشغيل / إيقاف | متوقف | لا يمكن اختياره |
+| <code dir="ltr">value</code> | نص |  | قيمة الخيار المحدد |
+| <code dir="ltr">label</code> | نص |  | اسمه لقارئات الشاشة |
+
+**<code dir="ltr">&lt;dz-segment&gt;</code>**
+
+| الخيار | النوع | القيمة الأولى | ما يفعله |
+| --- | --- | --- | --- |
+| <code dir="ltr">value</code> | نص |  | قيمته |
+| <code dir="ltr">disabled</code> | تشغيل / إيقاف | متوقف | لا يمكن اختياره |
 
 | slot | ما يوضع فيه |
 | --- | --- |
-| `start` | أيقونة قبل النص |
+| <code dir="ltr">start</code> | أيقونة قبل النص |
 
 | event | متى يحدث |
 | --- | --- |
-| `input` | مع كل تغيير أثناء الكتابة أو السحب |
-| `change` | عند اعتماد القيمة الجديدة |
+| <code dir="ltr">input</code> | مع كل تغيير أثناء الكتابة أو السحب |
+| <code dir="ltr">change</code> | عند اعتماد القيمة الجديدة |
 
 ### menu
 
 قائمة إجراءات قصيرة خلف زر.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/menu-dark.webp"><img src="assets/parts/menu-light.webp" alt="" width="304"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/menu-ar-dark.webp"><img src="assets/parts/menu-ar-light.webp" alt="" width="310"></picture>
+
+</div>
 
 ```html
 <dz-menu label="خيارات">
@@ -151,7 +171,7 @@ export const Example = () => (
 </script>
 ```
 
-<details><summary>الكود نفسه في React</summary>
+<details><summary dir="rtl">الكود نفسه في React</summary>
 
 ```jsx
 import { DzButton, DzMenu, DzMenuItem } from 'dezuno-design-system/react';
@@ -167,36 +187,40 @@ export const Example = () => (
 
 </details>
 
-| الخيار | النوع | القيمة الأولى | ما يفعله |
-| --- | --- | --- | --- |
-| `open` | تشغيل / إيقاف | متوقف | مفتوحة أو مغلقة، ومعها show() و close() |
-| `label` | نص |  | اسمه لقارئات الشاشة |
-
-**`<dz-menu-item>`**
+<div dir="rtl">
 
 | الخيار | النوع | القيمة الأولى | ما يفعله |
 | --- | --- | --- | --- |
-| `variant` | `default` `destructive` | `default` | destructive لما لا يمكن التراجع عنه |
-| `disabled` | تشغيل / إيقاف | متوقف | لا يمكن اختياره |
+| <code dir="ltr">open</code> | تشغيل / إيقاف | متوقف | مفتوحة أو مغلقة، ومعها show() و close() |
+| <code dir="ltr">label</code> | نص |  | اسمه لقارئات الشاشة |
+
+**<code dir="ltr">&lt;dz-menu-item&gt;</code>**
+
+| الخيار | النوع | القيمة الأولى | ما يفعله |
+| --- | --- | --- | --- |
+| <code dir="ltr">variant</code> | <code dir="ltr">default</code> <code dir="ltr">destructive</code> | <code dir="ltr">default</code> | destructive لما لا يمكن التراجع عنه |
+| <code dir="ltr">disabled</code> | تشغيل / إيقاف | متوقف | لا يمكن اختياره |
 
 | slot | ما يوضع فيه |
 | --- | --- |
-| `start` | أيقونة قبل النص |
-| `end` | أيقونة بعد النص |
+| <code dir="ltr">start</code> | أيقونة قبل النص |
+| <code dir="ltr">end</code> | أيقونة بعد النص |
 
 | slot | ما يوضع فيه |
 | --- | --- |
-| `trigger` | الزر الذي يفتحها |
+| <code dir="ltr">trigger</code> | الزر الذي يفتحها |
 
 | event | متى يحدث |
 | --- | --- |
-| `click` | على العنصر الذي اختير |
+| <code dir="ltr">click</code> | على العنصر الذي اختير |
 
 ### tabs
 
 أجزاء من صفحة واحدة، يظهر منها جزء في كل مرة. للتبويب ولوحته القيمة نفسها.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/tabs-dark.webp"><img src="assets/parts/tabs-light.webp" alt="" width="434"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/tabs-ar-dark.webp"><img src="assets/parts/tabs-ar-light.webp" alt="" width="434"></picture>
+
+</div>
 
 ```html
 <dz-tabs value="overview" label="المشروع">
@@ -207,7 +231,7 @@ export const Example = () => (
 </dz-tabs>
 ```
 
-<details><summary>الكود نفسه في React</summary>
+<details><summary dir="rtl">الكود نفسه في React</summary>
 
 ```jsx
 import { DzTab, DzTabPanel, DzTabs } from 'dezuno-design-system/react';
@@ -224,33 +248,37 @@ export const Example = () => (
 
 </details>
 
-| الخيار | النوع | القيمة الأولى | ما يفعله |
-| --- | --- | --- | --- |
-| `value` | نص |  | قيمة التبويب المفتوح |
-| `label` | نص |  | اسمه لقارئات الشاشة |
-
-**`<dz-tab>`**
+<div dir="rtl">
 
 | الخيار | النوع | القيمة الأولى | ما يفعله |
 | --- | --- | --- | --- |
-| `value` | نص |  | تربطه بلوحته |
-| `disabled` | تشغيل / إيقاف | متوقف | لا يمكن فتحه |
+| <code dir="ltr">value</code> | نص |  | قيمة التبويب المفتوح |
+| <code dir="ltr">label</code> | نص |  | اسمه لقارئات الشاشة |
 
-**`<dz-tab-panel>`**
+**<code dir="ltr">&lt;dz-tab&gt;</code>**
 
 | الخيار | النوع | القيمة الأولى | ما يفعله |
 | --- | --- | --- | --- |
-| `value` | نص |  | قيمة التبويب الخاص بها |
+| <code dir="ltr">value</code> | نص |  | تربطه بلوحته |
+| <code dir="ltr">disabled</code> | تشغيل / إيقاف | متوقف | لا يمكن فتحه |
+
+**<code dir="ltr">&lt;dz-tab-panel&gt;</code>**
+
+| الخيار | النوع | القيمة الأولى | ما يفعله |
+| --- | --- | --- | --- |
+| <code dir="ltr">value</code> | نص |  | قيمة التبويب الخاص بها |
 
 | event | متى يحدث |
 | --- | --- |
-| `change` | عند اعتماد القيمة الجديدة |
+| <code dir="ltr">change</code> | عند اعتماد القيمة الجديدة |
 
 ### accordion
 
 عنوان يفتح النص الذي تحته.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/accordion-dark.webp"><img src="assets/parts/accordion-light.webp" alt="" width="434"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/accordion-ar-dark.webp"><img src="assets/parts/accordion-ar-light.webp" alt="" width="434"></picture>
+
+</div>
 
 ```html
 <dz-accordion heading="هل يعمل بالعربية؟" open>
@@ -258,7 +286,7 @@ export const Example = () => (
 </dz-accordion>
 ```
 
-<details><summary>الكود نفسه في React</summary>
+<details><summary dir="rtl">الكود نفسه في React</summary>
 
 ```jsx
 import { DzAccordion } from 'dezuno-design-system/react';
@@ -272,21 +300,25 @@ export const Example = () => (
 
 </details>
 
+<div dir="rtl">
+
 | الخيار | النوع | القيمة الأولى | ما يفعله |
 | --- | --- | --- | --- |
-| `heading` | نص |  | النص الظاهر دائمًا |
-| `open` | تشغيل / إيقاف | متوقف | مفتوح أو مغلق |
-| `name` | نص |  | ما يحمل الاسم نفسه يغلق بعضه بعضًا |
+| <code dir="ltr">heading</code> | نص |  | النص الظاهر دائمًا |
+| <code dir="ltr">open</code> | تشغيل / إيقاف | متوقف | مفتوح أو مغلق |
+| <code dir="ltr">name</code> | نص |  | ما يحمل الاسم نفسه يغلق بعضه بعضًا |
 
 | event | متى يحدث |
 | --- | --- |
-| `toggle` | عند الفتح أو الإغلاق |
+| <code dir="ltr">toggle</code> | عند الفتح أو الإغلاق |
 
 ### steps
 
 موضع المستخدم في مهمة من عدة مراحل.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/steps-dark.webp"><img src="assets/parts/steps-light.webp" alt="" width="530"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/steps-ar-dark.webp"><img src="assets/parts/steps-ar-light.webp" alt="" width="530"></picture>
+
+</div>
 
 ```html
 <dz-steps current="2" label="الطلب">
@@ -296,7 +328,7 @@ export const Example = () => (
 </dz-steps>
 ```
 
-<details><summary>الكود نفسه في React</summary>
+<details><summary dir="rtl">الكود نفسه في React</summary>
 
 ```jsx
 import { DzStep, DzSteps } from 'dezuno-design-system/react';
@@ -312,29 +344,33 @@ export const Example = () => (
 
 </details>
 
-| الخيار | النوع | القيمة الأولى | ما يفعله |
-| --- | --- | --- | --- |
-| `current` | رقم | `1` | المرحلة الحالية بدءًا من 1، وواحد بعد الأخيرة يعني اكتمالها كلها |
-| `label` | نص |  | اسمه لقارئات الشاشة |
-
-**`<dz-step>`**
+<div dir="rtl">
 
 | الخيار | النوع | القيمة الأولى | ما يفعله |
 | --- | --- | --- | --- |
-| `heading` | نص |  | اسمها |
-| `help` | نص |  | سطر قصير تحتها |
+| <code dir="ltr">current</code> | رقم | <code dir="ltr">1</code> | المرحلة الحالية بدءًا من 1، وواحد بعد الأخيرة يعني اكتمالها كلها |
+| <code dir="ltr">label</code> | نص |  | اسمه لقارئات الشاشة |
+
+**<code dir="ltr">&lt;dz-step&gt;</code>**
+
+| الخيار | النوع | القيمة الأولى | ما يفعله |
+| --- | --- | --- | --- |
+| <code dir="ltr">heading</code> | نص |  | اسمها |
+| <code dir="ltr">help</code> | نص |  | سطر قصير تحتها |
 
 ### pagination
 
 صفحات قائمة طويلة.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/pagination-dark.webp"><img src="assets/parts/pagination-light.webp" alt="" width="442"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/pagination-ar-dark.webp"><img src="assets/parts/pagination-ar-light.webp" alt="" width="442"></picture>
+
+</div>
 
 ```html
 <dz-pagination page="2" pages="12"></dz-pagination>
 ```
 
-<details><summary>الكود نفسه في React</summary>
+<details><summary dir="rtl">الكود نفسه في React</summary>
 
 ```jsx
 import { DzPagination } from 'dezuno-design-system/react';
@@ -346,21 +382,25 @@ export const Example = () => (
 
 </details>
 
+<div dir="rtl">
+
 | الخيار | النوع | القيمة الأولى | ما يفعله |
 | --- | --- | --- | --- |
-| `page` | رقم | `1` | الصفحة المفتوحة |
-| `pages` | رقم | `1` | عدد الصفحات |
-| `label` | نص |  | اسمه لقارئات الشاشة |
+| <code dir="ltr">page</code> | رقم | <code dir="ltr">1</code> | الصفحة المفتوحة |
+| <code dir="ltr">pages</code> | رقم | <code dir="ltr">1</code> | عدد الصفحات |
+| <code dir="ltr">label</code> | نص |  | اسمه لقارئات الشاشة |
 
 | event | متى يحدث |
 | --- | --- |
-| `change` | عند اختيار صفحة أخرى، واقرأ page |
+| <code dir="ltr">change</code> | عند اختيار صفحة أخرى، واقرأ page |
 
 ### breadcrumb
 
 الطريق من الصفحة الرئيسية إلى هنا، والأخير هو الصفحة الحالية.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/breadcrumb-dark.webp"><img src="assets/parts/breadcrumb-light.webp" alt="" width="302"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/breadcrumb-ar-dark.webp"><img src="assets/parts/breadcrumb-ar-light.webp" alt="" width="292"></picture>
+
+</div>
 
 ```html
 <dz-breadcrumb>
@@ -370,7 +410,7 @@ export const Example = () => (
 </dz-breadcrumb>
 ```
 
-<details><summary>الكود نفسه في React</summary>
+<details><summary dir="rtl">الكود نفسه في React</summary>
 
 ```jsx
 import { DzBreadcrumb } from 'dezuno-design-system/react';
@@ -386,9 +426,11 @@ export const Example = () => (
 
 </details>
 
+<div dir="rtl">
+
 | الخيار | النوع | القيمة الأولى | ما يفعله |
 | --- | --- | --- | --- |
-| `label` | نص |  | اسمه لقارئات الشاشة |
+| <code dir="ltr">label</code> | نص |  | اسمه لقارئات الشاشة |
 
 ## النماذج
 
@@ -396,13 +438,15 @@ export const Example = () => (
 
 سطر واحد من النص.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/input-dark.webp"><img src="assets/parts/input-light.webp" alt="" width="434"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/input-ar-dark.webp"><img src="assets/parts/input-ar-light.webp" alt="" width="434"></picture>
+
+</div>
 
 ```html
 <dz-input label="البريد الإلكتروني" type="email" name="email" help="لإرسال الإيصال فقط." placeholder="salma@example.com"></dz-input>
 ```
 
-<details><summary>الكود نفسه في React</summary>
+<details><summary dir="rtl">الكود نفسه في React</summary>
 
 ```jsx
 import { DzInput } from 'dezuno-design-system/react';
@@ -414,39 +458,43 @@ export const Example = () => (
 
 </details>
 
+<div dir="rtl">
+
 | الخيار | النوع | القيمة الأولى | ما يفعله |
 | --- | --- | --- | --- |
-| `label` | نص |  | النص فوق الحقل |
-| `help` | نص |  | سطر توضيح تحت الحقل |
-| `error` | نص |  | يُظهر الحقل بحالة خطأ مع هذه الجملة |
-| `name` | نص |  | الاسم الذي يُرسل مع النموذج |
-| `required` | تشغيل / إيقاف | متوقف | لا يُرسل النموذج قبل ملئه |
-| `disabled` | تشغيل / إيقاف | متوقف | غير متاح |
-| `value` | نص |  | المكتوب في الحقل |
-| `type` | `text` `email` `password` `search` `tel` `url` `number` | `text` | نوع المطلوب، ولوحة المفاتيح على الهاتف |
-| `placeholder` | نص |  | مثال داخل الحقل الفارغ |
-| `size` | `small` `medium` `large` | `medium` | الحجم |
-| `readonly` | تشغيل / إيقاف | متوقف | للقراءة والنسخ فقط |
-| `autocomplete` | نص |  | ما يملؤه المتصفح. اكتب off أو new-password للبيانات السرية |
-| `pattern` | نص |  | قاعدة للقيمة كلها كما في HTML |
-| `minlength` | رقم |  | أقل عدد من الحروف |
-| `maxlength` | رقم |  | أكبر عدد من الحروف |
+| <code dir="ltr">label</code> | نص |  | النص فوق الحقل |
+| <code dir="ltr">help</code> | نص |  | سطر توضيح تحت الحقل |
+| <code dir="ltr">error</code> | نص |  | يُظهر الحقل بحالة خطأ مع هذه الجملة |
+| <code dir="ltr">name</code> | نص |  | الاسم الذي يُرسل مع النموذج |
+| <code dir="ltr">required</code> | تشغيل / إيقاف | متوقف | لا يُرسل النموذج قبل ملئه |
+| <code dir="ltr">disabled</code> | تشغيل / إيقاف | متوقف | غير متاح |
+| <code dir="ltr">value</code> | نص |  | المكتوب في الحقل |
+| <code dir="ltr">type</code> | <code dir="ltr">text</code> <code dir="ltr">email</code> <code dir="ltr">password</code> <code dir="ltr">search</code> <code dir="ltr">tel</code> <code dir="ltr">url</code> <code dir="ltr">number</code> | <code dir="ltr">text</code> | نوع المطلوب، ولوحة المفاتيح على الهاتف |
+| <code dir="ltr">placeholder</code> | نص |  | مثال داخل الحقل الفارغ |
+| <code dir="ltr">size</code> | <code dir="ltr">small</code> <code dir="ltr">medium</code> <code dir="ltr">large</code> | <code dir="ltr">medium</code> | الحجم |
+| <code dir="ltr">readonly</code> | تشغيل / إيقاف | متوقف | للقراءة والنسخ فقط |
+| <code dir="ltr">autocomplete</code> | نص |  | ما يملؤه المتصفح. اكتب off أو new-password للبيانات السرية |
+| <code dir="ltr">pattern</code> | نص |  | قاعدة للقيمة كلها كما في HTML |
+| <code dir="ltr">minlength</code> | رقم |  | أقل عدد من الحروف |
+| <code dir="ltr">maxlength</code> | رقم |  | أكبر عدد من الحروف |
 
 | slot | ما يوضع فيه |
 | --- | --- |
-| `start` | أيقونة قبل النص |
-| `end` | أيقونة بعد النص |
+| <code dir="ltr">start</code> | أيقونة قبل النص |
+| <code dir="ltr">end</code> | أيقونة بعد النص |
 
 | event | متى يحدث |
 | --- | --- |
-| `input` | مع كل تغيير أثناء الكتابة أو السحب |
-| `change` | عند اعتماد القيمة الجديدة |
+| <code dir="ltr">input</code> | مع كل تغيير أثناء الكتابة أو السحب |
+| <code dir="ltr">change</code> | عند اعتماد القيمة الجديدة |
 
 ### otp
 
 رمز مرسل في رسالة. يعرض جواب الخادم ولا يقرر بنفسه.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/otp-dark.webp"><img src="assets/parts/otp-light.webp" alt="" width="378"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/otp-ar-dark.webp"><img src="assets/parts/otp-ar-light.webp" alt="" width="378"></picture>
+
+</div>
 
 ```html
 <dz-otp label="الرمز المرسل إلى هاتفك" name="code" length="6"></dz-otp>
@@ -463,7 +511,7 @@ export const Example = () => (
 </script>
 ```
 
-<details><summary>الكود نفسه في React</summary>
+<details><summary dir="rtl">الكود نفسه في React</summary>
 
 ```jsx
 import { DzOtp } from 'dezuno-design-system/react';
@@ -475,30 +523,34 @@ export const Example = () => (
 
 </details>
 
+<div dir="rtl">
+
 | الخيار | النوع | القيمة الأولى | ما يفعله |
 | --- | --- | --- | --- |
-| `label` | نص |  | النص فوق الحقل |
-| `help` | نص |  | سطر توضيح تحت الحقل |
-| `error` | نص |  | يُظهر الحقل بحالة خطأ مع هذه الجملة |
-| `name` | نص |  | الاسم الذي يُرسل مع النموذج |
-| `required` | تشغيل / إيقاف | متوقف | لا يُرسل النموذج قبل ملئه |
-| `disabled` | تشغيل / إيقاف | متوقف | غير متاح |
-| `state` | `checking` `right` `wrong` |  | ما تعرفه عن الرمز |
-| `message` | نص |  | يظهر تحت الحقل مع الحالة |
-| `length` | رقم | `6` | عدد الأرقام |
-| `value` | نص |  | الأرقام المكتوبة |
+| <code dir="ltr">label</code> | نص |  | النص فوق الحقل |
+| <code dir="ltr">help</code> | نص |  | سطر توضيح تحت الحقل |
+| <code dir="ltr">error</code> | نص |  | يُظهر الحقل بحالة خطأ مع هذه الجملة |
+| <code dir="ltr">name</code> | نص |  | الاسم الذي يُرسل مع النموذج |
+| <code dir="ltr">required</code> | تشغيل / إيقاف | متوقف | لا يُرسل النموذج قبل ملئه |
+| <code dir="ltr">disabled</code> | تشغيل / إيقاف | متوقف | غير متاح |
+| <code dir="ltr">state</code> | <code dir="ltr">checking</code> <code dir="ltr">right</code> <code dir="ltr">wrong</code> |  | ما تعرفه عن الرمز |
+| <code dir="ltr">message</code> | نص |  | يظهر تحت الحقل مع الحالة |
+| <code dir="ltr">length</code> | رقم | <code dir="ltr">6</code> | عدد الأرقام |
+| <code dir="ltr">value</code> | نص |  | الأرقام المكتوبة |
 
 | event | متى يحدث |
 | --- | --- |
-| `complete` | عند كتابة آخر رقم |
-| `input` | مع كل تغيير أثناء الكتابة أو السحب |
-| `change` | عند اعتماد القيمة الجديدة |
+| <code dir="ltr">complete</code> | عند كتابة آخر رقم |
+| <code dir="ltr">input</code> | مع كل تغيير أثناء الكتابة أو السحب |
+| <code dir="ltr">change</code> | عند اعتماد القيمة الجديدة |
 
 ### select
 
 اختيار واحد من خيارات كثيرة.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/select-dark.webp"><img src="assets/parts/select-light.webp" alt="" width="434"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/select-ar-dark.webp"><img src="assets/parts/select-ar-light.webp" alt="" width="434"></picture>
+
+</div>
 
 ```html
 <dz-select label="المدينة" name="city" placeholder="اختر مدينة">
@@ -507,7 +559,7 @@ export const Example = () => (
 </dz-select>
 ```
 
-<details><summary>الكود نفسه في React</summary>
+<details><summary dir="rtl">الكود نفسه في React</summary>
 
 ```jsx
 import { DzOption, DzSelect } from 'dezuno-design-system/react';
@@ -522,39 +574,43 @@ export const Example = () => (
 
 </details>
 
-| الخيار | النوع | القيمة الأولى | ما يفعله |
-| --- | --- | --- | --- |
-| `label` | نص |  | النص فوق الحقل |
-| `help` | نص |  | سطر توضيح تحت الحقل |
-| `error` | نص |  | يُظهر الحقل بحالة خطأ مع هذه الجملة |
-| `name` | نص |  | الاسم الذي يُرسل مع النموذج |
-| `required` | تشغيل / إيقاف | متوقف | لا يُرسل النموذج قبل ملئه |
-| `disabled` | تشغيل / إيقاف | متوقف | غير متاح |
-| `value` | نص |  | قيمة الخيار المحدد |
-| `placeholder` | نص |  | يظهر إلى أن يختار المستخدم |
-| `size` | `small` `medium` `large` | `medium` | الحجم |
-
-**`<dz-option>`**
+<div dir="rtl">
 
 | الخيار | النوع | القيمة الأولى | ما يفعله |
 | --- | --- | --- | --- |
-| `value` | نص |  | قيمته |
-| `disabled` | تشغيل / إيقاف | متوقف | لا يمكن اختياره |
+| <code dir="ltr">label</code> | نص |  | النص فوق الحقل |
+| <code dir="ltr">help</code> | نص |  | سطر توضيح تحت الحقل |
+| <code dir="ltr">error</code> | نص |  | يُظهر الحقل بحالة خطأ مع هذه الجملة |
+| <code dir="ltr">name</code> | نص |  | الاسم الذي يُرسل مع النموذج |
+| <code dir="ltr">required</code> | تشغيل / إيقاف | متوقف | لا يُرسل النموذج قبل ملئه |
+| <code dir="ltr">disabled</code> | تشغيل / إيقاف | متوقف | غير متاح |
+| <code dir="ltr">value</code> | نص |  | قيمة الخيار المحدد |
+| <code dir="ltr">placeholder</code> | نص |  | يظهر إلى أن يختار المستخدم |
+| <code dir="ltr">size</code> | <code dir="ltr">small</code> <code dir="ltr">medium</code> <code dir="ltr">large</code> | <code dir="ltr">medium</code> | الحجم |
+
+**<code dir="ltr">&lt;dz-option&gt;</code>**
+
+| الخيار | النوع | القيمة الأولى | ما يفعله |
+| --- | --- | --- | --- |
+| <code dir="ltr">value</code> | نص |  | قيمته |
+| <code dir="ltr">disabled</code> | تشغيل / إيقاف | متوقف | لا يمكن اختياره |
 
 | slot | ما يوضع فيه |
 | --- | --- |
-| `start` | أيقونة قبل النص |
+| <code dir="ltr">start</code> | أيقونة قبل النص |
 
 | event | متى يحدث |
 | --- | --- |
-| `input` | مع كل تغيير أثناء الكتابة أو السحب |
-| `change` | عند اعتماد القيمة الجديدة |
+| <code dir="ltr">input</code> | مع كل تغيير أثناء الكتابة أو السحب |
+| <code dir="ltr">change</code> | عند اعتماد القيمة الجديدة |
 
 ### radio
 
 اختيار واحد من عدد قليل، مع مكان للتوضيح.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/radio-dark.webp"><img src="assets/parts/radio-light.webp" alt="" width="242"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/radio-ar-dark.webp"><img src="assets/parts/radio-ar-light.webp" alt="" width="261"></picture>
+
+</div>
 
 ```html
 <dz-radio-group label="التوصيل" name="delivery" value="express">
@@ -563,7 +619,7 @@ export const Example = () => (
 </dz-radio-group>
 ```
 
-<details><summary>الكود نفسه في React</summary>
+<details><summary dir="rtl">الكود نفسه في React</summary>
 
 ```jsx
 import { DzRadio, DzRadioGroup } from 'dezuno-design-system/react';
@@ -578,41 +634,45 @@ export const Example = () => (
 
 </details>
 
-| الخيار | النوع | القيمة الأولى | ما يفعله |
-| --- | --- | --- | --- |
-| `label` | نص |  | النص فوق الحقل |
-| `help` | نص |  | سطر توضيح تحت الحقل |
-| `error` | نص |  | يُظهر الحقل بحالة خطأ مع هذه الجملة |
-| `name` | نص |  | الاسم الذي يُرسل مع النموذج |
-| `required` | تشغيل / إيقاف | متوقف | لا يُرسل النموذج قبل ملئه |
-| `disabled` | تشغيل / إيقاف | متوقف | غير متاح |
-| `value` | نص |  | قيمة الخيار المحدد |
-
-**`<dz-radio>`**
+<div dir="rtl">
 
 | الخيار | النوع | القيمة الأولى | ما يفعله |
 | --- | --- | --- | --- |
-| `value` | نص |  | قيمته |
-| `help` | نص |  | سطر تحت نصه |
-| `disabled` | تشغيل / إيقاف | متوقف | لا يمكن اختياره |
-| `checked` | تشغيل / إيقاف | متوقف | محدد، والمجموعة تتولى ذلك |
+| <code dir="ltr">label</code> | نص |  | النص فوق الحقل |
+| <code dir="ltr">help</code> | نص |  | سطر توضيح تحت الحقل |
+| <code dir="ltr">error</code> | نص |  | يُظهر الحقل بحالة خطأ مع هذه الجملة |
+| <code dir="ltr">name</code> | نص |  | الاسم الذي يُرسل مع النموذج |
+| <code dir="ltr">required</code> | تشغيل / إيقاف | متوقف | لا يُرسل النموذج قبل ملئه |
+| <code dir="ltr">disabled</code> | تشغيل / إيقاف | متوقف | غير متاح |
+| <code dir="ltr">value</code> | نص |  | قيمة الخيار المحدد |
+
+**<code dir="ltr">&lt;dz-radio&gt;</code>**
+
+| الخيار | النوع | القيمة الأولى | ما يفعله |
+| --- | --- | --- | --- |
+| <code dir="ltr">value</code> | نص |  | قيمته |
+| <code dir="ltr">help</code> | نص |  | سطر تحت نصه |
+| <code dir="ltr">disabled</code> | تشغيل / إيقاف | متوقف | لا يمكن اختياره |
+| <code dir="ltr">checked</code> | تشغيل / إيقاف | متوقف | محدد، والمجموعة تتولى ذلك |
 
 | event | متى يحدث |
 | --- | --- |
-| `input` | مع كل تغيير أثناء الكتابة أو السحب |
-| `change` | عند اعتماد القيمة الجديدة |
+| <code dir="ltr">input</code> | مع كل تغيير أثناء الكتابة أو السحب |
+| <code dir="ltr">change</code> | عند اعتماد القيمة الجديدة |
 
 ### checkbox
 
 نعم أو لا، أو عدة اختيارات من قائمة. نصه يُكتب بين الوسمين.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/checkbox-dark.webp"><img src="assets/parts/checkbox-light.webp" alt="" width="290"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/checkbox-ar-dark.webp"><img src="assets/parts/checkbox-ar-light.webp" alt="" width="260"></picture>
+
+</div>
 
 ```html
 <dz-checkbox name="letter" checked>أرسلوا إليّ النشرة الشهرية</dz-checkbox>
 ```
 
-<details><summary>الكود نفسه في React</summary>
+<details><summary dir="rtl">الكود نفسه في React</summary>
 
 ```jsx
 import { DzCheckbox } from 'dezuno-design-system/react';
@@ -624,34 +684,38 @@ export const Example = () => (
 
 </details>
 
+<div dir="rtl">
+
 | الخيار | النوع | القيمة الأولى | ما يفعله |
 | --- | --- | --- | --- |
-| `checked` | تشغيل / إيقاف | متوقف | محدد أو لا |
-| `indeterminate` | تشغيل / إيقاف | متوقف | بعض ما يمثله وليس كله |
-| `value` | نص | `on` | ما يُرسل مع النموذج عند تحديده |
-| `help` | نص |  | سطر توضيح تحت الحقل |
-| `error` | نص |  | يُظهر الحقل بحالة خطأ مع هذه الجملة |
-| `name` | نص |  | الاسم الذي يُرسل مع النموذج |
-| `required` | تشغيل / إيقاف | متوقف | لا يُرسل النموذج قبل ملئه |
-| `disabled` | تشغيل / إيقاف | متوقف | غير متاح |
-| `label` | نص |  | اسمه لقارئات الشاشة |
+| <code dir="ltr">checked</code> | تشغيل / إيقاف | متوقف | محدد أو لا |
+| <code dir="ltr">indeterminate</code> | تشغيل / إيقاف | متوقف | بعض ما يمثله وليس كله |
+| <code dir="ltr">value</code> | نص | <code dir="ltr">on</code> | ما يُرسل مع النموذج عند تحديده |
+| <code dir="ltr">help</code> | نص |  | سطر توضيح تحت الحقل |
+| <code dir="ltr">error</code> | نص |  | يُظهر الحقل بحالة خطأ مع هذه الجملة |
+| <code dir="ltr">name</code> | نص |  | الاسم الذي يُرسل مع النموذج |
+| <code dir="ltr">required</code> | تشغيل / إيقاف | متوقف | لا يُرسل النموذج قبل ملئه |
+| <code dir="ltr">disabled</code> | تشغيل / إيقاف | متوقف | غير متاح |
+| <code dir="ltr">label</code> | نص |  | اسمه لقارئات الشاشة |
 
 | event | متى يحدث |
 | --- | --- |
-| `input` | مع كل تغيير أثناء الكتابة أو السحب |
-| `change` | عند اعتماد القيمة الجديدة |
+| <code dir="ltr">input</code> | مع كل تغيير أثناء الكتابة أو السحب |
+| <code dir="ltr">change</code> | عند اعتماد القيمة الجديدة |
 
 ### switch
 
 يشغّل إعدادًا أو يوقفه في الحال.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/switch-dark.webp"><img src="assets/parts/switch-light.webp" alt="" width="242"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/switch-ar-dark.webp"><img src="assets/parts/switch-ar-light.webp" alt="" width="242"></picture>
+
+</div>
 
 ```html
 <dz-switch name="quiet" checked>ساعات الهدوء</dz-switch>
 ```
 
-<details><summary>الكود نفسه في React</summary>
+<details><summary dir="rtl">الكود نفسه في React</summary>
 
 ```jsx
 import { DzSwitch } from 'dezuno-design-system/react';
@@ -663,33 +727,37 @@ export const Example = () => (
 
 </details>
 
+<div dir="rtl">
+
 | الخيار | النوع | القيمة الأولى | ما يفعله |
 | --- | --- | --- | --- |
-| `checked` | تشغيل / إيقاف | متوقف | يعمل أو متوقف |
-| `value` | نص | `on` | ما يُرسل مع النموذج عند تشغيله |
-| `help` | نص |  | سطر توضيح تحت الحقل |
-| `error` | نص |  | يُظهر الحقل بحالة خطأ مع هذه الجملة |
-| `name` | نص |  | الاسم الذي يُرسل مع النموذج |
-| `required` | تشغيل / إيقاف | متوقف | لا يُرسل النموذج قبل ملئه |
-| `disabled` | تشغيل / إيقاف | متوقف | غير متاح |
-| `label` | نص |  | اسمه لقارئات الشاشة |
+| <code dir="ltr">checked</code> | تشغيل / إيقاف | متوقف | يعمل أو متوقف |
+| <code dir="ltr">value</code> | نص | <code dir="ltr">on</code> | ما يُرسل مع النموذج عند تشغيله |
+| <code dir="ltr">help</code> | نص |  | سطر توضيح تحت الحقل |
+| <code dir="ltr">error</code> | نص |  | يُظهر الحقل بحالة خطأ مع هذه الجملة |
+| <code dir="ltr">name</code> | نص |  | الاسم الذي يُرسل مع النموذج |
+| <code dir="ltr">required</code> | تشغيل / إيقاف | متوقف | لا يُرسل النموذج قبل ملئه |
+| <code dir="ltr">disabled</code> | تشغيل / إيقاف | متوقف | غير متاح |
+| <code dir="ltr">label</code> | نص |  | اسمه لقارئات الشاشة |
 
 | event | متى يحدث |
 | --- | --- |
-| `input` | مع كل تغيير أثناء الكتابة أو السحب |
-| `change` | عند اعتماد القيمة الجديدة |
+| <code dir="ltr">input</code> | مع كل تغيير أثناء الكتابة أو السحب |
+| <code dir="ltr">change</code> | عند اعتماد القيمة الجديدة |
 
 ### slider
 
 قيمة لا يلزم أن تكون دقيقة.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/slider-dark.webp"><img src="assets/parts/slider-light.webp" alt="" width="434"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/slider-ar-dark.webp"><img src="assets/parts/slider-ar-light.webp" alt="" width="434"></picture>
+
+</div>
 
 ```html
 <dz-slider label="الميزانية" name="budget" value="60" unit="%" shown></dz-slider>
 ```
 
-<details><summary>الكود نفسه في React</summary>
+<details><summary dir="rtl">الكود نفسه في React</summary>
 
 ```jsx
 import { DzSlider } from 'dezuno-design-system/react';
@@ -701,37 +769,41 @@ export const Example = () => (
 
 </details>
 
+<div dir="rtl">
+
 | الخيار | النوع | القيمة الأولى | ما يفعله |
 | --- | --- | --- | --- |
-| `label` | نص |  | النص فوق الحقل |
-| `help` | نص |  | سطر توضيح تحت الحقل |
-| `error` | نص |  | يُظهر الحقل بحالة خطأ مع هذه الجملة |
-| `name` | نص |  | الاسم الذي يُرسل مع النموذج |
-| `required` | تشغيل / إيقاف | متوقف | لا يُرسل النموذج قبل ملئه |
-| `disabled` | تشغيل / إيقاف | متوقف | غير متاح |
-| `value` | رقم | `0` | القيمة الحالية |
-| `min` | رقم | `0` | أصغر قيمة |
-| `max` | رقم | `100` | أكبر قيمة |
-| `step` | رقم | `1` | مقدار الخطوة |
-| `shown` | تشغيل / إيقاف | متوقف | يكتب القيمة بجانب العنوان |
-| `unit` | نص |  | تُكتب بعد الرقم |
+| <code dir="ltr">label</code> | نص |  | النص فوق الحقل |
+| <code dir="ltr">help</code> | نص |  | سطر توضيح تحت الحقل |
+| <code dir="ltr">error</code> | نص |  | يُظهر الحقل بحالة خطأ مع هذه الجملة |
+| <code dir="ltr">name</code> | نص |  | الاسم الذي يُرسل مع النموذج |
+| <code dir="ltr">required</code> | تشغيل / إيقاف | متوقف | لا يُرسل النموذج قبل ملئه |
+| <code dir="ltr">disabled</code> | تشغيل / إيقاف | متوقف | غير متاح |
+| <code dir="ltr">value</code> | رقم | <code dir="ltr">0</code> | القيمة الحالية |
+| <code dir="ltr">min</code> | رقم | <code dir="ltr">0</code> | أصغر قيمة |
+| <code dir="ltr">max</code> | رقم | <code dir="ltr">100</code> | أكبر قيمة |
+| <code dir="ltr">step</code> | رقم | <code dir="ltr">1</code> | مقدار الخطوة |
+| <code dir="ltr">shown</code> | تشغيل / إيقاف | متوقف | يكتب القيمة بجانب العنوان |
+| <code dir="ltr">unit</code> | نص |  | تُكتب بعد الرقم |
 
 | event | متى يحدث |
 | --- | --- |
-| `input` | مع كل تغيير أثناء الكتابة أو السحب |
-| `change` | عند اعتماد القيمة الجديدة |
+| <code dir="ltr">input</code> | مع كل تغيير أثناء الكتابة أو السحب |
+| <code dir="ltr">change</code> | عند اعتماد القيمة الجديدة |
 
 ### stepper
 
 رقم صغير، مثل الكمية.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/stepper-dark.webp"><img src="assets/parts/stepper-light.webp" alt="" width="242"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/stepper-ar-dark.webp"><img src="assets/parts/stepper-ar-light.webp" alt="" width="242"></picture>
+
+</div>
 
 ```html
 <dz-stepper label="الكمية" name="count" value="2" min="1" max="9"></dz-stepper>
 ```
 
-<details><summary>الكود نفسه في React</summary>
+<details><summary dir="rtl">الكود نفسه في React</summary>
 
 ```jsx
 import { DzStepper } from 'dezuno-design-system/react';
@@ -743,35 +815,39 @@ export const Example = () => (
 
 </details>
 
+<div dir="rtl">
+
 | الخيار | النوع | القيمة الأولى | ما يفعله |
 | --- | --- | --- | --- |
-| `label` | نص |  | النص فوق الحقل |
-| `help` | نص |  | سطر توضيح تحت الحقل |
-| `error` | نص |  | يُظهر الحقل بحالة خطأ مع هذه الجملة |
-| `name` | نص |  | الاسم الذي يُرسل مع النموذج |
-| `required` | تشغيل / إيقاف | متوقف | لا يُرسل النموذج قبل ملئه |
-| `disabled` | تشغيل / إيقاف | متوقف | غير متاح |
-| `value` | رقم | `0` | الرقم |
-| `min` | رقم | `0` | الأصغر |
-| `max` | رقم | `99` | الأكبر |
-| `step` | رقم | `1` | مقدار ما تضيفه الضغطة |
+| <code dir="ltr">label</code> | نص |  | النص فوق الحقل |
+| <code dir="ltr">help</code> | نص |  | سطر توضيح تحت الحقل |
+| <code dir="ltr">error</code> | نص |  | يُظهر الحقل بحالة خطأ مع هذه الجملة |
+| <code dir="ltr">name</code> | نص |  | الاسم الذي يُرسل مع النموذج |
+| <code dir="ltr">required</code> | تشغيل / إيقاف | متوقف | لا يُرسل النموذج قبل ملئه |
+| <code dir="ltr">disabled</code> | تشغيل / إيقاف | متوقف | غير متاح |
+| <code dir="ltr">value</code> | رقم | <code dir="ltr">0</code> | الرقم |
+| <code dir="ltr">min</code> | رقم | <code dir="ltr">0</code> | الأصغر |
+| <code dir="ltr">max</code> | رقم | <code dir="ltr">99</code> | الأكبر |
+| <code dir="ltr">step</code> | رقم | <code dir="ltr">1</code> | مقدار ما تضيفه الضغطة |
 
 | event | متى يحدث |
 | --- | --- |
-| `input` | مع كل تغيير أثناء الكتابة أو السحب |
-| `change` | عند اعتماد القيمة الجديدة |
+| <code dir="ltr">input</code> | مع كل تغيير أثناء الكتابة أو السحب |
+| <code dir="ltr">change</code> | عند اعتماد القيمة الجديدة |
 
 ### rating
 
 نجوم للتقييم أو للعرض.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/rating-dark.webp"><img src="assets/parts/rating-light.webp" alt="" width="242"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/rating-ar-dark.webp"><img src="assets/parts/rating-ar-light.webp" alt="" width="242"></picture>
+
+</div>
 
 ```html
 <dz-rating label="كيف كانت التجربة؟" name="score" value="4"></dz-rating>
 ```
 
-<details><summary>الكود نفسه في React</summary>
+<details><summary dir="rtl">الكود نفسه في React</summary>
 
 ```jsx
 import { DzRating } from 'dezuno-design-system/react';
@@ -783,34 +859,38 @@ export const Example = () => (
 
 </details>
 
+<div dir="rtl">
+
 | الخيار | النوع | القيمة الأولى | ما يفعله |
 | --- | --- | --- | --- |
-| `label` | نص |  | النص فوق الحقل |
-| `help` | نص |  | سطر توضيح تحت الحقل |
-| `error` | نص |  | يُظهر الحقل بحالة خطأ مع هذه الجملة |
-| `name` | نص |  | الاسم الذي يُرسل مع النموذج |
-| `required` | تشغيل / إيقاف | متوقف | لا يُرسل النموذج قبل ملئه |
-| `disabled` | تشغيل / إيقاف | متوقف | غير متاح |
-| `value` | رقم | `0` | عدد النجوم، ومع readonly يمكن كتابة 4.6 |
-| `max` | رقم | `5` | من كم نجمة |
-| `readonly` | تشغيل / إيقاف | متوقف | للعرض فقط |
+| <code dir="ltr">label</code> | نص |  | النص فوق الحقل |
+| <code dir="ltr">help</code> | نص |  | سطر توضيح تحت الحقل |
+| <code dir="ltr">error</code> | نص |  | يُظهر الحقل بحالة خطأ مع هذه الجملة |
+| <code dir="ltr">name</code> | نص |  | الاسم الذي يُرسل مع النموذج |
+| <code dir="ltr">required</code> | تشغيل / إيقاف | متوقف | لا يُرسل النموذج قبل ملئه |
+| <code dir="ltr">disabled</code> | تشغيل / إيقاف | متوقف | غير متاح |
+| <code dir="ltr">value</code> | رقم | <code dir="ltr">0</code> | عدد النجوم، ومع readonly يمكن كتابة 4.6 |
+| <code dir="ltr">max</code> | رقم | <code dir="ltr">5</code> | من كم نجمة |
+| <code dir="ltr">readonly</code> | تشغيل / إيقاف | متوقف | للعرض فقط |
 
 | event | متى يحدث |
 | --- | --- |
-| `input` | مع كل تغيير أثناء الكتابة أو السحب |
-| `change` | عند اعتماد القيمة الجديدة |
+| <code dir="ltr">input</code> | مع كل تغيير أثناء الكتابة أو السحب |
+| <code dir="ltr">change</code> | عند اعتماد القيمة الجديدة |
 
 ### textarea
 
 عدة أسطر، ويكبر مع النص.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/textarea-dark.webp"><img src="assets/parts/textarea-light.webp" alt="" width="434"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/textarea-ar-dark.webp"><img src="assets/parts/textarea-ar-light.webp" alt="" width="434"></picture>
+
+</div>
 
 ```html
 <dz-textarea label="ملاحظة لمندوب التوصيل" name="note" placeholder="الطابق الثاني، الباب الأزرق"></dz-textarea>
 ```
 
-<details><summary>الكود نفسه في React</summary>
+<details><summary dir="rtl">الكود نفسه في React</summary>
 
 ```jsx
 import { DzTextarea } from 'dezuno-design-system/react';
@@ -822,36 +902,40 @@ export const Example = () => (
 
 </details>
 
+<div dir="rtl">
+
 | الخيار | النوع | القيمة الأولى | ما يفعله |
 | --- | --- | --- | --- |
-| `label` | نص |  | النص فوق الحقل |
-| `help` | نص |  | سطر توضيح تحت الحقل |
-| `error` | نص |  | يُظهر الحقل بحالة خطأ مع هذه الجملة |
-| `name` | نص |  | الاسم الذي يُرسل مع النموذج |
-| `required` | تشغيل / إيقاف | متوقف | لا يُرسل النموذج قبل ملئه |
-| `disabled` | تشغيل / إيقاف | متوقف | غير متاح |
-| `value` | نص |  | المكتوب في الحقل |
-| `placeholder` | نص |  | مثال داخل الحقل الفارغ |
-| `rows` | رقم | `3` | الارتفاع في البداية بعدد الأسطر |
-| `maxlength` | رقم |  | أكبر عدد من الحروف |
-| `readonly` | تشغيل / إيقاف | متوقف | للقراءة والنسخ فقط |
+| <code dir="ltr">label</code> | نص |  | النص فوق الحقل |
+| <code dir="ltr">help</code> | نص |  | سطر توضيح تحت الحقل |
+| <code dir="ltr">error</code> | نص |  | يُظهر الحقل بحالة خطأ مع هذه الجملة |
+| <code dir="ltr">name</code> | نص |  | الاسم الذي يُرسل مع النموذج |
+| <code dir="ltr">required</code> | تشغيل / إيقاف | متوقف | لا يُرسل النموذج قبل ملئه |
+| <code dir="ltr">disabled</code> | تشغيل / إيقاف | متوقف | غير متاح |
+| <code dir="ltr">value</code> | نص |  | المكتوب في الحقل |
+| <code dir="ltr">placeholder</code> | نص |  | مثال داخل الحقل الفارغ |
+| <code dir="ltr">rows</code> | رقم | <code dir="ltr">3</code> | الارتفاع في البداية بعدد الأسطر |
+| <code dir="ltr">maxlength</code> | رقم |  | أكبر عدد من الحروف |
+| <code dir="ltr">readonly</code> | تشغيل / إيقاف | متوقف | للقراءة والنسخ فقط |
 
 | event | متى يحدث |
 | --- | --- |
-| `input` | مع كل تغيير أثناء الكتابة أو السحب |
-| `change` | عند اعتماد القيمة الجديدة |
+| <code dir="ltr">input</code> | مع كل تغيير أثناء الكتابة أو السحب |
+| <code dir="ltr">change</code> | عند اعتماد القيمة الجديدة |
 
 ### file-drop
 
 ملفات بالسحب أو بالاختيار. افحصها مرة أخرى على الخادم.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/file-drop-dark.webp"><img src="assets/parts/file-drop-light.webp" alt="" width="434"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/file-drop-ar-dark.webp"><img src="assets/parts/file-drop-ar-light.webp" alt="" width="434"></picture>
+
+</div>
 
 ```html
 <dz-file-drop label="الملفات" name="files" accept=".pdf,image/*" limit="10" multiple help="ملف PDF أو صور، حتى 10 ميجابايت لكل ملف"></dz-file-drop>
 ```
 
-<details><summary>الكود نفسه في React</summary>
+<details><summary dir="rtl">الكود نفسه في React</summary>
 
 ```jsx
 import { DzFileDrop } from 'dezuno-design-system/react';
@@ -863,22 +947,24 @@ export const Example = () => (
 
 </details>
 
+<div dir="rtl">
+
 | الخيار | النوع | القيمة الأولى | ما يفعله |
 | --- | --- | --- | --- |
-| `label` | نص |  | النص فوق الحقل |
-| `help` | نص |  | سطر توضيح تحت الحقل |
-| `error` | نص |  | يُظهر الحقل بحالة خطأ مع هذه الجملة |
-| `name` | نص |  | الاسم الذي يُرسل مع النموذج |
-| `required` | تشغيل / إيقاف | متوقف | لا يُرسل النموذج قبل ملئه |
-| `disabled` | تشغيل / إيقاف | متوقف | غير متاح |
-| `text` | نص |  | السطر الكبير في الداخل |
-| `multiple` | تشغيل / إيقاف | متوقف | أكثر من ملف |
-| `accept` | نص |  | الأنواع المقبولة كما في HTML |
-| `limit` | رقم | `0` | أكبر ملف بالميجابايت، و 0 يقبل أي حجم |
+| <code dir="ltr">label</code> | نص |  | النص فوق الحقل |
+| <code dir="ltr">help</code> | نص |  | سطر توضيح تحت الحقل |
+| <code dir="ltr">error</code> | نص |  | يُظهر الحقل بحالة خطأ مع هذه الجملة |
+| <code dir="ltr">name</code> | نص |  | الاسم الذي يُرسل مع النموذج |
+| <code dir="ltr">required</code> | تشغيل / إيقاف | متوقف | لا يُرسل النموذج قبل ملئه |
+| <code dir="ltr">disabled</code> | تشغيل / إيقاف | متوقف | غير متاح |
+| <code dir="ltr">text</code> | نص |  | السطر الكبير في الداخل |
+| <code dir="ltr">multiple</code> | تشغيل / إيقاف | متوقف | أكثر من ملف |
+| <code dir="ltr">accept</code> | نص |  | الأنواع المقبولة كما في HTML |
+| <code dir="ltr">limit</code> | رقم | <code dir="ltr">0</code> | أكبر ملف بالميجابايت، و 0 يقبل أي حجم |
 
 | event | متى يحدث |
 | --- | --- |
-| `change` | عند إضافة ملفات أو إزالتها |
+| <code dir="ltr">change</code> | عند إضافة ملفات أو إزالتها |
 
 ## عرض البيانات
 
@@ -886,13 +972,15 @@ export const Example = () => (
 
 رقم واحد في لوحة المتابعة، مع تغيّره ومساره.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/stat-card-dark.webp"><img src="assets/parts/stat-card-light.webp" alt="" width="434"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/stat-card-ar-dark.webp"><img src="assets/parts/stat-card-ar-light.webp" alt="" width="434"></picture>
+
+</div>
 
 ```html
 <dz-stat-card heading="مبيعات هذا الشهر" value="48200" was="41900" format="currency" currency="USD" text="منذ نوفمبر" values="28,31,30,36,34,41,39,48"></dz-stat-card>
 ```
 
-<details><summary>الكود نفسه في React</summary>
+<details><summary dir="rtl">الكود نفسه في React</summary>
 
 ```jsx
 import { DzStatCard } from 'dezuno-design-system/react';
@@ -904,26 +992,30 @@ export const Example = () => (
 
 </details>
 
+<div dir="rtl">
+
 | الخيار | النوع | القيمة الأولى | ما يفعله |
 | --- | --- | --- | --- |
-| `heading` | نص |  | ما يُحسب |
-| `value` | رقم | `0` | الرقم الآن |
-| `was` | رقم | `0` | الرقم السابق، وتُحسب النسبة منه |
-| `format` | `number` `compact` `percent` `currency` | `number` | طريقة كتابته |
-| `currency` | نص | `EGP` | ثلاثة حروف مثل EGP أو SAR |
-| `good` | `up` `down` | `up` | الاتجاه الجيد، و down لما يُفضَّل أن يقل مثل الشكاوى |
-| `text` | نص |  | بجانب نسبة التغيّر |
-| `values` | نص |  | قيم الخط مفصولة بفواصل: 4,6,5,9 |
+| <code dir="ltr">heading</code> | نص |  | ما يُحسب |
+| <code dir="ltr">value</code> | رقم | <code dir="ltr">0</code> | الرقم الآن |
+| <code dir="ltr">was</code> | رقم | <code dir="ltr">0</code> | الرقم السابق، وتُحسب النسبة منه |
+| <code dir="ltr">format</code> | <code dir="ltr">number</code> <code dir="ltr">compact</code> <code dir="ltr">percent</code> <code dir="ltr">currency</code> | <code dir="ltr">number</code> | طريقة كتابته |
+| <code dir="ltr">currency</code> | نص | <code dir="ltr">EGP</code> | ثلاثة حروف مثل EGP أو SAR |
+| <code dir="ltr">good</code> | <code dir="ltr">up</code> <code dir="ltr">down</code> | <code dir="ltr">up</code> | الاتجاه الجيد، و down لما يُفضَّل أن يقل مثل الشكاوى |
+| <code dir="ltr">text</code> | نص |  | بجانب نسبة التغيّر |
+| <code dir="ltr">values</code> | نص |  | قيم الخط مفصولة بفواصل: 4,6,5,9 |
 
 | slot | ما يوضع فيه |
 | --- | --- |
-| `icon` | أيقونة بجانب العنوان |
+| <code dir="ltr">icon</code> | أيقونة بجانب العنوان |
 
 ### card
 
 يجمع ما ينتمي بعضه إلى بعض في مكان واحد.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/card-dark.webp"><img src="assets/parts/card-light.webp" alt="" width="434"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/card-ar-dark.webp"><img src="assets/parts/card-ar-light.webp" alt="" width="434"></picture>
+
+</div>
 
 ```html
 <dz-card look="outline">
@@ -934,7 +1026,7 @@ export const Example = () => (
 </dz-card>
 ```
 
-<details><summary>الكود نفسه في React</summary>
+<details><summary dir="rtl">الكود نفسه في React</summary>
 
 ```jsx
 import { DzButton, DzCard } from 'dezuno-design-system/react';
@@ -951,22 +1043,26 @@ export const Example = () => (
 
 </details>
 
+<div dir="rtl">
+
 | الخيار | النوع | القيمة الأولى | ما يفعله |
 | --- | --- | --- | --- |
-| `look` | `plain` `soft` `outline` | `plain` | بلا خلفية، أو بخلفية هادئة، أو بإطار |
+| <code dir="ltr">look</code> | <code dir="ltr">plain</code> <code dir="ltr">soft</code> <code dir="ltr">outline</code> | <code dir="ltr">plain</code> | بلا خلفية، أو بخلفية هادئة، أو بإطار |
 
 | slot | ما يوضع فيه |
 | --- | --- |
-| `media` | صورة بعرض البطاقة |
-| `title` | العنوان |
-| `subtitle` | سطر هادئ تحته |
-| `footer` | الأزرار |
+| <code dir="ltr">media</code> | صورة بعرض البطاقة |
+| <code dir="ltr">title</code> | العنوان |
+| <code dir="ltr">subtitle</code> | سطر هادئ تحته |
+| <code dir="ltr">footer</code> | الأزرار |
 
 ### timeline
 
 ما حدث وما يحدث الآن وما سيأتي.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/timeline-dark.webp"><img src="assets/parts/timeline-light.webp" alt="" width="434"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/timeline-ar-dark.webp"><img src="assets/parts/timeline-ar-light.webp" alt="" width="434"></picture>
+
+</div>
 
 ```html
 <dz-timeline>
@@ -976,7 +1072,7 @@ export const Example = () => (
 </dz-timeline>
 ```
 
-<details><summary>الكود نفسه في React</summary>
+<details><summary dir="rtl">الكود نفسه في React</summary>
 
 ```jsx
 import { DzTimeline, DzTimelineItem } from 'dezuno-design-system/react';
@@ -992,24 +1088,28 @@ export const Example = () => (
 
 </details>
 
-**`<dz-timeline-item>`**
+<div dir="rtl">
+
+**<code dir="ltr">&lt;dz-timeline-item&gt;</code>**
 
 | الخيار | النوع | القيمة الأولى | ما يفعله |
 | --- | --- | --- | --- |
-| `heading` | نص |  | الحدث |
-| `text` | نص |  | تفاصيل عنه |
-| `time` | نص |  | الوقت كما تكتبه |
-| `status` | `done` `current` `next` `problem` | `done` | حالته |
+| <code dir="ltr">heading</code> | نص |  | الحدث |
+| <code dir="ltr">text</code> | نص |  | تفاصيل عنه |
+| <code dir="ltr">time</code> | نص |  | الوقت كما تكتبه |
+| <code dir="ltr">status</code> | <code dir="ltr">done</code> <code dir="ltr">current</code> <code dir="ltr">next</code> <code dir="ltr">problem</code> | <code dir="ltr">done</code> | حالته |
 
 | slot | ما يوضع فيه |
 | --- | --- |
-| `icon` | أيقونتك بدل العلامة |
+| <code dir="ltr">icon</code> | أيقونتك بدل العلامة |
 
 ### empty-state
 
 مكان لا شيء فيه بعد، وما يمكن فعله.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/empty-state-dark.webp"><img src="assets/parts/empty-state-light.webp" alt="" width="530"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/empty-state-ar-dark.webp"><img src="assets/parts/empty-state-ar-light.webp" alt="" width="530"></picture>
+
+</div>
 
 ```html
 <dz-empty-state picture="inbox" heading="لا توجد طلبات بعد" text="يظهر الطلب الأول هنا.">
@@ -1017,7 +1117,7 @@ export const Example = () => (
 </dz-empty-state>
 ```
 
-<details><summary>الكود نفسه في React</summary>
+<details><summary dir="rtl">الكود نفسه في React</summary>
 
 ```jsx
 import { DzButton, DzEmptyState } from 'dezuno-design-system/react';
@@ -1031,27 +1131,31 @@ export const Example = () => (
 
 </details>
 
+<div dir="rtl">
+
 | الخيار | النوع | القيمة الأولى | ما يفعله |
 | --- | --- | --- | --- |
-| `picture` | `search` `inbox` `cart` `done` `none` | `search` | الرسم، ويأخذ لونك |
-| `heading` | نص |  | ما الناقص |
-| `text` | نص |  | السبب أو الخطوة التالية |
+| <code dir="ltr">picture</code> | <code dir="ltr">search</code> <code dir="ltr">inbox</code> <code dir="ltr">cart</code> <code dir="ltr">done</code> <code dir="ltr">none</code> | <code dir="ltr">search</code> | الرسم، ويأخذ لونك |
+| <code dir="ltr">heading</code> | نص |  | ما الناقص |
+| <code dir="ltr">text</code> | نص |  | السبب أو الخطوة التالية |
 
 | slot | ما يوضع فيه |
 | --- | --- |
-| `actions` | زر أو زران |
+| <code dir="ltr">actions</code> | زر أو زران |
 
 ### ring
 
 جزء من كل. نصه يُكتب بين الوسمين.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/ring-dark.webp"><img src="assets/parts/ring-light.webp" alt="" width="322"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/ring-ar-dark.webp"><img src="assets/parts/ring-ar-light.webp" alt="" width="322"></picture>
+
+</div>
 
 ```html
 <dz-ring value="72" label="هدف الشهر" size="large">72%</dz-ring>
 ```
 
-<details><summary>الكود نفسه في React</summary>
+<details><summary dir="rtl">الكود نفسه في React</summary>
 
 ```jsx
 import { DzRing } from 'dezuno-design-system/react';
@@ -1063,19 +1167,23 @@ export const Example = () => (
 
 </details>
 
+<div dir="rtl">
+
 | الخيار | النوع | القيمة الأولى | ما يفعله |
 | --- | --- | --- | --- |
-| `value` | رقم | `0` | المقدار |
-| `max` | رقم | `100` | من كم |
-| `tone` | `brand` `success` `warning` `danger` `info` `quiet` | `brand` | معنى اللون |
-| `size` | `small` `medium` `large` | `medium` | الحجم |
-| `label` | نص |  | اسمه لقارئات الشاشة |
+| <code dir="ltr">value</code> | رقم | <code dir="ltr">0</code> | المقدار |
+| <code dir="ltr">max</code> | رقم | <code dir="ltr">100</code> | من كم |
+| <code dir="ltr">tone</code> | <code dir="ltr">brand</code> <code dir="ltr">success</code> <code dir="ltr">warning</code> <code dir="ltr">danger</code> <code dir="ltr">info</code> <code dir="ltr">quiet</code> | <code dir="ltr">brand</code> | معنى اللون |
+| <code dir="ltr">size</code> | <code dir="ltr">small</code> <code dir="ltr">medium</code> <code dir="ltr">large</code> | <code dir="ltr">medium</code> | الحجم |
+| <code dir="ltr">label</code> | نص |  | اسمه لقارئات الشاشة |
 
 ### number
 
 رقم تتحرك خاناته إلى القيمة الجديدة.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/number-dark.webp"><img src="assets/parts/number-light.webp" alt="" width="242"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/number-ar-dark.webp"><img src="assets/parts/number-ar-light.webp" alt="" width="242"></picture>
+
+</div>
 
 ```html
 <dz-number value="128450" format="money" currency="USD"></dz-number>
@@ -1087,7 +1195,7 @@ export const Example = () => (
 </script>
 ```
 
-<details><summary>الكود نفسه في React</summary>
+<details><summary dir="rtl">الكود نفسه في React</summary>
 
 ```jsx
 import { DzNumber } from 'dezuno-design-system/react';
@@ -1099,23 +1207,27 @@ export const Example = () => (
 
 </details>
 
+<div dir="rtl">
+
 | الخيار | النوع | القيمة الأولى | ما يفعله |
 | --- | --- | --- | --- |
-| `value` | رقم | `0` | الرقم، ومع percent يكون 12 هو 12% |
-| `format` | `number` `money` `percent` `short` | `number` | طريقة كتابته بحسب لغة الصفحة |
-| `currency` | نص | `EGP` | ثلاثة حروف مع money |
+| <code dir="ltr">value</code> | رقم | <code dir="ltr">0</code> | الرقم، ومع percent يكون 12 هو 12% |
+| <code dir="ltr">format</code> | <code dir="ltr">number</code> <code dir="ltr">money</code> <code dir="ltr">percent</code> <code dir="ltr">short</code> | <code dir="ltr">number</code> | طريقة كتابته بحسب لغة الصفحة |
+| <code dir="ltr">currency</code> | نص | <code dir="ltr">EGP</code> | ثلاثة حروف مع money |
 
 ### avatar
 
 شخص: صورته أو أوائل حروف اسمه.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/avatar-dark.webp"><img src="assets/parts/avatar-light.webp" alt="" width="270"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/avatar-ar-dark.webp"><img src="assets/parts/avatar-ar-light.webp" alt="" width="270"></picture>
+
+</div>
 
 ```html
 <dz-avatar name="سلمى عادل" size="large" color="blue"></dz-avatar>
 ```
 
-<details><summary>الكود نفسه في React</summary>
+<details><summary dir="rtl">الكود نفسه في React</summary>
 
 ```jsx
 import { DzAvatar } from 'dezuno-design-system/react';
@@ -1127,24 +1239,28 @@ export const Example = () => (
 
 </details>
 
+<div dir="rtl">
+
 | الخيار | النوع | القيمة الأولى | ما يفعله |
 | --- | --- | --- | --- |
-| `name` | نص |  | الاسم كاملًا |
-| `src` | نص |  | عنوان الصورة، ومن دونه تظهر الحروف |
-| `size` | `small` `medium` `large` | `medium` | الحجم |
-| `color` | `neutral` `blue` `teal` `green` `orange` `red` | `neutral` | الخلفية وراء الحروف |
+| <code dir="ltr">name</code> | نص |  | الاسم كاملًا |
+| <code dir="ltr">src</code> | نص |  | عنوان الصورة، ومن دونه تظهر الحروف |
+| <code dir="ltr">size</code> | <code dir="ltr">small</code> <code dir="ltr">medium</code> <code dir="ltr">large</code> | <code dir="ltr">medium</code> | الحجم |
+| <code dir="ltr">color</code> | <code dir="ltr">neutral</code> <code dir="ltr">blue</code> <code dir="ltr">teal</code> <code dir="ltr">green</code> <code dir="ltr">orange</code> <code dir="ltr">red</code> | <code dir="ltr">neutral</code> | الخلفية وراء الحروف |
 
 ### badge
 
 حالة في كلمة واحدة.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/badge-dark.webp"><img src="assets/parts/badge-light.webp" alt="" width="453"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/badge-ar-dark.webp"><img src="assets/parts/badge-ar-light.webp" alt="" width="459"></picture>
+
+</div>
 
 ```html
 <dz-badge variant="success">نشط</dz-badge>
 ```
 
-<details><summary>الكود نفسه في React</summary>
+<details><summary dir="rtl">الكود نفسه في React</summary>
 
 ```jsx
 import { DzBadge } from 'dezuno-design-system/react';
@@ -1156,16 +1272,20 @@ export const Example = () => (
 
 </details>
 
+<div dir="rtl">
+
 | الخيار | النوع | القيمة الأولى | ما يفعله |
 | --- | --- | --- | --- |
-| `variant` | `neutral` `primary` `info` `success` `warning` `error` | `neutral` | معنى اللون |
-| `look` | `light` `solid` | `light` | هادئ أو قوي |
+| <code dir="ltr">variant</code> | <code dir="ltr">neutral</code> <code dir="ltr">primary</code> <code dir="ltr">info</code> <code dir="ltr">success</code> <code dir="ltr">warning</code> <code dir="ltr">error</code> | <code dir="ltr">neutral</code> | معنى اللون |
+| <code dir="ltr">look</code> | <code dir="ltr">light</code> <code dir="ltr">solid</code> | <code dir="ltr">light</code> | هادئ أو قوي |
 
 ### tag
 
 عامل تصفية أو كلمة يمكن إزالتها.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/tag-dark.webp"><img src="assets/parts/tag-light.webp" alt="" width="345"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/tag-ar-dark.webp"><img src="assets/parts/tag-ar-light.webp" alt="" width="337"></picture>
+
+</div>
 
 ```html
 <dz-tag removable>القاهرة</dz-tag>
@@ -1177,7 +1297,7 @@ export const Example = () => (
 </script>
 ```
 
-<details><summary>الكود نفسه في React</summary>
+<details><summary dir="rtl">الكود نفسه في React</summary>
 
 ```jsx
 import { DzTag } from 'dezuno-design-system/react';
@@ -1189,29 +1309,33 @@ export const Example = () => (
 
 </details>
 
+<div dir="rtl">
+
 | الخيار | النوع | القيمة الأولى | ما يفعله |
 | --- | --- | --- | --- |
-| `removable` | تشغيل / إيقاف | متوقف | مع زر لإزالته |
+| <code dir="ltr">removable</code> | تشغيل / إيقاف | متوقف | مع زر لإزالته |
 
 | slot | ما يوضع فيه |
 | --- | --- |
-| `start` | أيقونة قبل النص |
+| <code dir="ltr">start</code> | أيقونة قبل النص |
 
 | event | متى يحدث |
 | --- | --- |
-| `remove` | عند الإزالة، و preventDefault() يبقيه |
+| <code dir="ltr">remove</code> | عند الإزالة، و preventDefault() يبقيه |
 
 ### skeleton
 
 يحجز المكان أثناء التحميل.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/skeleton-dark.webp"><img src="assets/parts/skeleton-light.webp" alt="" width="434"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/skeleton-ar-dark.webp"><img src="assets/parts/skeleton-ar-light.webp" alt="" width="434"></picture>
+
+</div>
 
 ```html
 <dz-skeleton shape="list"></dz-skeleton>
 ```
 
-<details><summary>الكود نفسه في React</summary>
+<details><summary dir="rtl">الكود نفسه في React</summary>
 
 ```jsx
 import { DzSkeleton } from 'dezuno-design-system/react';
@@ -1223,10 +1347,12 @@ export const Example = () => (
 
 </details>
 
+<div dir="rtl">
+
 | الخيار | النوع | القيمة الأولى | ما يفعله |
 | --- | --- | --- | --- |
-| `shape` | `text` `list` `card` | `text` | شكل ما سيظهر |
-| `lines` | رقم | `3` | عدد الأسطر مع text |
+| <code dir="ltr">shape</code> | <code dir="ltr">text</code> <code dir="ltr">list</code> <code dir="ltr">card</code> | <code dir="ltr">text</code> | شكل ما سيظهر |
+| <code dir="ltr">lines</code> | رقم | <code dir="ltr">3</code> | عدد الأسطر مع text |
 
 ## الاستجابة
 
@@ -1234,7 +1360,9 @@ export const Example = () => (
 
 خبر يبقى في الصفحة إلى أن ينتهي أمره.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/message-dark.webp"><img src="assets/parts/message-light.webp" alt="" width="530"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/message-ar-dark.webp"><img src="assets/parts/message-ar-light.webp" alt="" width="530"></picture>
+
+</div>
 
 ```html
 <dz-message variant="warning" heading="تنتهي خطتك يوم الأحد" closable>
@@ -1243,7 +1371,7 @@ export const Example = () => (
 </dz-message>
 ```
 
-<details><summary>الكود نفسه في React</summary>
+<details><summary dir="rtl">الكود نفسه في React</summary>
 
 ```jsx
 import { DzButton, DzMessage } from 'dezuno-design-system/react';
@@ -1258,25 +1386,29 @@ export const Example = () => (
 
 </details>
 
+<div dir="rtl">
+
 | الخيار | النوع | القيمة الأولى | ما يفعله |
 | --- | --- | --- | --- |
-| `variant` | `info` `success` `warning` `error` `neutral` | `info` | نوع الخبر |
-| `heading` | نص |  | الخبر في كلمات قليلة |
-| `closable` | تشغيل / إيقاف | متوقف | مع زر للإغلاق |
+| <code dir="ltr">variant</code> | <code dir="ltr">info</code> <code dir="ltr">success</code> <code dir="ltr">warning</code> <code dir="ltr">error</code> <code dir="ltr">neutral</code> | <code dir="ltr">info</code> | نوع الخبر |
+| <code dir="ltr">heading</code> | نص |  | الخبر في كلمات قليلة |
+| <code dir="ltr">closable</code> | تشغيل / إيقاف | متوقف | مع زر للإغلاق |
 
 | slot | ما يوضع فيه |
 | --- | --- |
-| `actions` | زر أو زران |
+| <code dir="ltr">actions</code> | زر أو زران |
 
 | event | متى يحدث |
 | --- | --- |
-| `close` | عند الإغلاق، و preventDefault() يبقيه |
+| <code dir="ltr">close</code> | عند الإغلاق، و preventDefault() يبقيه |
 
 ### toast
 
 رد قصير على ما فعله المستخدم. استدعاء واحد ولا يحتاج إلى وسم.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/toast-dark.webp"><img src="assets/parts/toast-light.webp" alt="" width="432"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/toast-ar-dark.webp"><img src="assets/parts/toast-ar-light.webp" alt="" width="432"></picture>
+
+</div>
 
 ```js
 Dezuno.toast({
@@ -1287,7 +1419,7 @@ Dezuno.toast({
 });
 ```
 
-<details><summary>الكود نفسه في React</summary>
+<details><summary dir="rtl">الكود نفسه في React</summary>
 
 ```js
 import { toast } from 'dezuno-design-system/react';
@@ -1302,19 +1434,23 @@ toast({
 
 </details>
 
+<div dir="rtl">
+
 | الخيار | النوع | القيمة الأولى | ما يفعله |
 | --- | --- | --- | --- |
-| `heading` | نص |  | الرد في كلمات قليلة |
-| `text` | نص |  | سطر إضافي |
-| `variant` | `success` `info` `warning` `error` | `success` | نوع الرد |
-| `action` | object |  | { label, run }: كلمة واحدة للضغط |
-| `duration` | رقم | `5000` | بالمللي ثانية، و 8000 مع action، و 0 يبقيه |
+| <code dir="ltr">heading</code> | نص |  | الرد في كلمات قليلة |
+| <code dir="ltr">text</code> | نص |  | سطر إضافي |
+| <code dir="ltr">variant</code> | <code dir="ltr">success</code> <code dir="ltr">info</code> <code dir="ltr">warning</code> <code dir="ltr">error</code> | <code dir="ltr">success</code> | نوع الرد |
+| <code dir="ltr">action</code> | object |  | { label, run }: كلمة واحدة للضغط |
+| <code dir="ltr">duration</code> | رقم | <code dir="ltr">5000</code> | بالمللي ثانية، و 8000 مع action، و 0 يبقيه |
 
 ### dialog
 
 سؤال لا بد من إجابته أولًا.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/dialog-dark.webp"><img src="assets/parts/dialog-light.webp" alt="" width="520"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/dialog-ar-dark.webp"><img src="assets/parts/dialog-ar-light.webp" alt="" width="520"></picture>
+
+</div>
 
 ```html
 <dz-dialog heading="هل تريد حذف هذا المشروع؟">
@@ -1332,7 +1468,7 @@ toast({
 </script>
 ```
 
-<details><summary>الكود نفسه في React</summary>
+<details><summary dir="rtl">الكود نفسه في React</summary>
 
 ```jsx
 import { DzButton, DzDialog } from 'dezuno-design-system/react';
@@ -1348,31 +1484,35 @@ export const Example = () => (
 
 </details>
 
+<div dir="rtl">
+
 | الخيار | النوع | القيمة الأولى | ما يفعله |
 | --- | --- | --- | --- |
-| `open` | تشغيل / إيقاف | متوقف | مفتوحة أو مغلقة، ومعها show() و close() |
-| `heading` | نص |  | السؤال |
-| `locked` | تشغيل / إيقاف | متوقف | لا تُغلق إلا بأزرارك |
+| <code dir="ltr">open</code> | تشغيل / إيقاف | متوقف | مفتوحة أو مغلقة، ومعها show() و close() |
+| <code dir="ltr">heading</code> | نص |  | السؤال |
+| <code dir="ltr">locked</code> | تشغيل / إيقاف | متوقف | لا تُغلق إلا بأزرارك |
 
 | slot | ما يوضع فيه |
 | --- | --- |
-| `footer` | الأزرار |
+| <code dir="ltr">footer</code> | الأزرار |
 
 | event | متى يحدث |
 | --- | --- |
-| `close` | عند الإغلاق |
+| <code dir="ltr">close</code> | عند الإغلاق |
 
 ### progress
 
 مدى تقدّم ما يستغرق وقتًا.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/progress-dark.webp"><img src="assets/parts/progress-light.webp" alt="" width="434"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/progress-ar-dark.webp"><img src="assets/parts/progress-ar-light.webp" alt="" width="434"></picture>
+
+</div>
 
 ```html
 <dz-progress label="رفع الصور" value="64"></dz-progress>
 ```
 
-<details><summary>الكود نفسه في React</summary>
+<details><summary dir="rtl">الكود نفسه في React</summary>
 
 ```jsx
 import { DzProgress } from 'dezuno-design-system/react';
@@ -1384,17 +1524,21 @@ export const Example = () => (
 
 </details>
 
+<div dir="rtl">
+
 | الخيار | النوع | القيمة الأولى | ما يفعله |
 | --- | --- | --- | --- |
-| `value` | رقم | `0` | من 0 إلى 100 |
-| `label` | نص |  | ما الذي يحدث |
-| `indeterminate` | تشغيل / إيقاف | متوقف | المدة غير معروفة |
+| <code dir="ltr">value</code> | رقم | <code dir="ltr">0</code> | من 0 إلى 100 |
+| <code dir="ltr">label</code> | نص |  | ما الذي يحدث |
+| <code dir="ltr">indeterminate</code> | تشغيل / إيقاف | متوقف | المدة غير معروفة |
 
 ### tooltip
 
 كلمات قليلة إضافية عن شيء واحد، وليست ضرورية.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/tooltip-dark.webp"><img src="assets/parts/tooltip-light.webp" alt="" width="242"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/tooltip-ar-dark.webp"><img src="assets/parts/tooltip-ar-light.webp" alt="" width="242"></picture>
+
+</div>
 
 ```html
 <dz-tooltip text="يفتح في نافذة جديدة">
@@ -1402,7 +1546,7 @@ export const Example = () => (
 </dz-tooltip>
 ```
 
-<details><summary>الكود نفسه في React</summary>
+<details><summary dir="rtl">الكود نفسه في React</summary>
 
 ```jsx
 import { DzButton, DzTooltip } from 'dezuno-design-system/react';
@@ -1416,21 +1560,25 @@ export const Example = () => (
 
 </details>
 
+<div dir="rtl">
+
 | الخيار | النوع | القيمة الأولى | ما يفعله |
 | --- | --- | --- | --- |
-| `text` | نص |  | النص |
+| <code dir="ltr">text</code> | نص |  | النص |
 
 ### spinner
 
 هناك ما يجري الآن.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/spinner-dark.webp"><img src="assets/parts/spinner-light.webp" alt="" width="242"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/parts/spinner-ar-dark.webp"><img src="assets/parts/spinner-ar-light.webp" alt="" width="242"></picture>
+
+</div>
 
 ```html
 <dz-spinner size="large" label="تحميل الطلبات"></dz-spinner>
 ```
 
-<details><summary>الكود نفسه في React</summary>
+<details><summary dir="rtl">الكود نفسه في React</summary>
 
 ```jsx
 import { DzSpinner } from 'dezuno-design-system/react';
@@ -1442,7 +1590,11 @@ export const Example = () => (
 
 </details>
 
+<div dir="rtl">
+
 | الخيار | النوع | القيمة الأولى | ما يفعله |
 | --- | --- | --- | --- |
-| `size` | `small` `medium` `large` | `medium` | الحجم |
-| `label` | نص |  | اسمه لقارئات الشاشة |
+| <code dir="ltr">size</code> | <code dir="ltr">small</code> <code dir="ltr">medium</code> <code dir="ltr">large</code> | <code dir="ltr">medium</code> | الحجم |
+| <code dir="ltr">label</code> | نص |  | اسمه لقارئات الشاشة |
+
+</div>

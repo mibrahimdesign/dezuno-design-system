@@ -17,8 +17,6 @@
 
 This is the free version, made for you to try. It is not the full Dezuno. [What the full one adds](#the-full-version) is at the end.
 
-![People use the page: menus, a code, a slider, another color, light and Arabic](assets/demo.gif)
-
 ## Contents
 
 1. [Download it](#1-download-it)
@@ -221,6 +219,8 @@ The components are real form fields. They go with the form, wait for what is req
 ```
 
 ## 7. The 35 components
+
+![People use the page: menus, a code, a slider, another color, light and Arabic](assets/demo.gif)
 
 | | |
 | --- | --- |

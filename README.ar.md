@@ -19,8 +19,6 @@
 
 هذه هي النسخة المجانية، وقد صُنعت لتجرّبها. وهي ليست Dezuno الكامل، وستجد [ما تضيفه النسخة الكاملة](#النسخة-الكاملة) في آخر الصفحة.
 
-![استخدام الصفحة: قوائم ورمز تحقق وشريط قيمة ولون آخر والوضع الفاتح والعربية](assets/demo.gif)
-
 ## المحتويات
 
 1. [التحميل](#1-التحميل)
@@ -37,8 +35,8 @@
 **لصفحة HTML**
 
 1. اضغط الزر الأخضر **Code** أعلى هذه الصفحة، ثم **Download ZIP**.
-2. افتح الملف المضغوط، وستجد داخله مجلدًا اسمه `dist`.
-3. انسخ `dist` إلى مشروعك وغيّر اسمه إلى `dezuno`.
+2. افتح الملف المضغوط، وستجد داخله مجلدًا اسمه <code dir="ltr">dist</code>.
+3. انسخ <code dir="ltr">dist</code> إلى مشروعك وغيّر اسمه إلى <code dir="ltr">dezuno</code>.
 
 </div>
 
@@ -54,7 +52,7 @@ my-page/
 
 <div dir="rtl">
 
-يحتوي `dezuno.js` على المكوّنات، و `theme.css` على الألوان والمقاسات والوضعين الفاتح والداكن، و `fonts.css` على الخط للعربية والإنجليزية.
+يحتوي <code dir="ltr">dezuno.js</code> على المكوّنات، و <code dir="ltr">theme.css</code> على الألوان والمقاسات والوضعين الفاتح والداكن، و <code dir="ltr">fonts.css</code> على الخط للعربية والإنجليزية.
 
 **لـ React**
 
@@ -68,7 +66,7 @@ npm install github:mibrahimdesign/dezuno-design-system
 
 ## 2. الاستخدام في صفحة HTML
 
-ضع هذا الكود في `index.html` وافتح الملف بضغطتين. لا يوجد ما تبنيه أو تشغّله.
+ضع هذا الكود في <code dir="ltr">index.html</code> وافتح الملف بضغطتين. لا يوجد ما تبنيه أو تشغّله.
 
 </div>
 
@@ -92,7 +90,7 @@ npm install github:mibrahimdesign/dezuno-design-system
 
 <div dir="rtl">
 
-المكوّن وسم يبدأ بـ `dz-`. اكتبه كما تكتب أي وسم آخر، وأغلقه دائمًا: `<dz-input></dz-input>`.
+المكوّن وسم يبدأ بـ <code dir="ltr">dz-</code>. اكتبه كما تكتب أي وسم آخر، وأغلقه دائمًا: <code dir="ltr">&lt;dz-input&gt;&lt;/dz-input&gt;</code>.
 
 ## 3. الاستخدام في React
 
@@ -130,7 +128,7 @@ export function Newsletter() {
 
 <div dir="rtl">
 
-تتغير الأسماء قليلًا: `dz-stat-card` يصبح `DzStatCard`، والحدث `change` يصبح `onChange`. ولكل شيء أنواع TypeScript جاهزة.
+تتغير الأسماء قليلًا: <code dir="ltr">dz-stat-card</code> يصبح <code dir="ltr">DzStatCard</code>، والحدث <code dir="ltr">change</code> يصبح <code dir="ltr">onChange</code>. ولكل شيء أنواع TypeScript جاهزة.
 
 ## 4. تشغيل الخيارات
 
@@ -138,9 +136,9 @@ export function Newsletter() {
 
 | النوع | في HTML | في React |
 | --- | --- | --- |
-| **تشغيل / إيقاف** | اكتب اسمه لتشغيله واحذفه لإيقافه: `<dz-button loading>` | `<DzButton loading>` أو `loading={busy}` |
-| **اختيار** | كلمة من عدة كلمات: `size="small"` | `size="small"` |
-| **نص أو رقم** | `label="الميزانية"` و `value="60"` | `label="الميزانية"` و `value={60}` |
+| **تشغيل / إيقاف** | اكتب اسمه لتشغيله واحذفه لإيقافه: <code dir="ltr">&lt;dz-button loading&gt;</code> | <code dir="ltr">&lt;DzButton loading&gt;</code> أو <code dir="ltr">loading={busy}</code> |
+| **اختيار** | كلمة من عدة كلمات: <code dir="ltr">size="small"</code> | <code dir="ltr">size="small"</code> |
+| **نص أو رقم** | <code dir="ltr">label="الميزانية"</code> و <code dir="ltr">value="60"</code> | <code dir="ltr">label="الميزانية"</code> و <code dir="ltr">value={60}</code> |
 
 زر واحد، ونضيف إليه خيارًا بعد خيار:
 
@@ -178,7 +176,7 @@ document.querySelector('dz-input').addEventListener('input', (event) => {
 
 <div dir="rtl">
 
-**لوضع شيء من عندك داخل المكوّن**، مثل أيقونة، استخدم `slot`:
+**لوضع شيء من عندك داخل المكوّن**، مثل أيقونة، استخدم <code dir="ltr">slot</code>:
 
 </div>
 
@@ -202,11 +200,11 @@ document.querySelector('dz-input').addEventListener('input', (event) => {
 
 <div dir="rtl">
 
-لفتح تلك الصفحة على جهازك، افتح Terminal في المجلد الذي حمّلته، واكتب `npx serve docs`، ثم افتح العنوان الذي يظهر.
+لفتح تلك الصفحة على جهازك، افتح Terminal في المجلد الذي حمّلته، واكتب <code dir="ltr">npx serve docs</code>، ثم افتح العنوان الذي يظهر.
 
 ## 5. اجعله يشبهك
 
-**لون واحد.** اكتبه مرة واحدة في ملف CSS الخاص بك بعد `theme.css`. تُحسب منه التعبئة والنصوص والخلفيات الهادئة وحلقات التركيز، في الفاتح والداكن، وتبقى مقروءة.
+**لون واحد.** اكتبه مرة واحدة في ملف CSS الخاص بك بعد <code dir="ltr">theme.css</code>. تُحسب منه التعبئة والنصوص والخلفيات الهادئة وحلقات التركيز، في الفاتح والداكن، وتبقى مقروءة.
 
 </div>
 
@@ -233,9 +231,9 @@ document.querySelector('dz-input').addEventListener('input', (event) => {
 
 <div dir="rtl">
 
-**العربية.** اكتب `lang="ar"` و `dir="rtl"` كما في السطر السابق، فينقلب اتجاه المكوّنات وتتحدث العربية مع قارئات الشاشة.
+**العربية.** اكتب <code dir="ltr">lang="ar"</code> و <code dir="ltr">dir="rtl"</code> كما في السطر السابق، فينقلب اتجاه المكوّنات وتتحدث العربية مع قارئات الشاشة.
 
-**كل ما عدا ذلك.** كل لون وزاوية ومدة حركة متغيّر CSS في [`theme.css`](src/theme.css)، ويمكنك استخدامه في تصميمك أيضًا: `var(--dz-color-bg-subtle)`. ويمكن تغيير جزء واحد من مكوّن واحد من الخارج:
+**كل ما عدا ذلك.** كل لون وزاوية ومدة حركة متغيّر CSS في [<code dir="ltr">theme.css</code>](src/theme.css)، ويمكنك استخدامه في تصميمك أيضًا: <code dir="ltr">var(--dz-color-bg-subtle)</code>. ويمكن تغيير جزء واحد من مكوّن واحد من الخارج:
 
 </div>
 
@@ -278,6 +276,8 @@ dz-card::part(card) {
 
 ## 7. المكوّنات الخمسة والثلاثون
 
+![استخدام الصفحة: قوائم ورمز تحقق وشريط قيمة ولون آخر والوضع الفاتح والعربية](assets/demo.gif)
+
 | | |
 | --- | --- |
 | **الأفعال والتنقل** | [button](COMPONENTS.ar.md#button) · [segmented](COMPONENTS.ar.md#segmented) · [menu](COMPONENTS.ar.md#menu) · [tabs](COMPONENTS.ar.md#tabs) · [accordion](COMPONENTS.ar.md#accordion) · [steps](COMPONENTS.ar.md#steps) · [pagination](COMPONENTS.ar.md#pagination) · [breadcrumb](COMPONENTS.ar.md#breadcrumb) |
@@ -295,10 +295,10 @@ dz-card::part(card) {
 
 **إذا لم يظهر شيء**
 
-- **الوسوم تظهر نصًا عاديًا:** لم يُعثر على `dezuno.js`. تأكد من أن المجلد بجانب صفحتك اسمه `dezuno`.
-- **لا توجد ألوان:** ملف `theme.css` غير موجود، أو يأتي بعد ملف CSS الخاص بك.
-- **مكوّن يبتلع ما بعده:** لم يُغلق. اكتب `<dz-input></dz-input>` وليس `<dz-input />`.
-- **رقم لا يعمل في React:** ضعه بين قوسين: `value={60}` وليس `value="60"`.
+- **الوسوم تظهر نصًا عاديًا:** لم يُعثر على <code dir="ltr">dezuno.js</code>. تأكد من أن المجلد بجانب صفحتك اسمه <code dir="ltr">dezuno</code>.
+- **لا توجد ألوان:** ملف <code dir="ltr">theme.css</code> غير موجود، أو يأتي بعد ملف CSS الخاص بك.
+- **مكوّن يبتلع ما بعده:** لم يُغلق. اكتب <code dir="ltr">&lt;dz-input&gt;&lt;/dz-input&gt;</code> وليس <code dir="ltr">&lt;dz-input /&gt;</code>.
+- **رقم لا يعمل في React:** ضعه بين قوسين: <code dir="ltr">value={60}</code> وليس <code dir="ltr">value="60"</code>.
 
 ## النسخة الكاملة
 
